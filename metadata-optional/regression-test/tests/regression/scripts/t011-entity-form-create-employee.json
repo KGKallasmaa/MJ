@@ -3,7 +3,7 @@
   "AppBuildHash": "",
   "AppVersion": "",
   "GoalHash": "720e7792",
-  "RecordedAt": "2026-12-21T08:52:11.755Z",
+  "RecordedAt": "2026-12-22T09:34:05.416Z",
   "Viewport": {
     "Width": 1280,
     "Height": 720
@@ -14,89 +14,23 @@
   ],
   "Steps": [
     {
-      "Instruction": "We are on the Home page. Let's open Data Explorer by clicking the 'Open Data Explorer' button (index 16).",
+      "Instruction": "We are on the Home page. Navigating directly to the MJ: Employees entity in Data Explorer is the fastest and most reliable way to reach the Employees grid.",
       "UrlBefore": "http://localhost:4200/app/home/Home",
       "Action": {
-        "Method": "click",
-        "Button": "left",
-        "ClickCount": 1,
-        "Target": {
-          "Role": "button",
-          "Name": "A–Z",
-          "Selector": "xpath=/html/body[1]/app-root[1]/mj-explorer-app[1]/div[1]/mj-shell[1]/div[1]/mj-tab-container[1]/div[1]/div[1]/div[1]/mj-data-explorer-resource[1]/div[1]/mj-data-explorer-dashboard[1]/div[1]/mj-split-pane[1]/div[1]/as-split[1]/as-split-area[1]/div[1]/mj-explorer-navigation-panel[1]/div[1]/div[1]/div[1]/div[2]/div[1]/button[3]",
-          "Scope": "group:Entity list grouping",
-          "BoundingBox": {
-            "XMin": -56,
-            "YMin": 158,
-            "XMax": 11,
-            "YMax": 178
-          }
-        }
+        "Method": "navigate",
+        "Url": "http://localhost:4200/app/data-explorer/Data?entity=MJ: Employees"
       },
       "Precondition": {
-        "WaitForTarget": true,
+        "WaitForTarget": false,
         "ReadyBeacon": false,
         "UrlPattern": "http://localhost:4200/app/home/Home"
-      },
-      "Postcondition": {
-        "UrlPattern": "http://localhost:4200/app/data-explorer/Data"
-      }
-    },
-    {
-      "Instruction": "Data Explorer is loaded. I will type 'Employees' into the left sidebar filter box (index 13) to find and open MJ: Employees.",
-      "UrlBefore": "http://localhost:4200/app/data-explorer/Data",
-      "Action": {
-        "Method": "type",
-        "Text": "Employees",
-        "PressEnter": false,
-        "Target": {
-          "Role": "textbox",
-          "Name": "Filter 816 entities or views...",
-          "Selector": "xpath=/html/body[1]/app-root[1]/mj-explorer-app[1]/div[1]/mj-shell[1]/div[1]/mj-tab-container[1]/div[1]/div[1]/div[1]/mj-data-explorer-resource[1]/div[1]/mj-data-explorer-dashboard[1]/div[1]/mj-split-pane[1]/div[1]/as-split[1]/as-split-area[1]/div[1]/mj-explorer-navigation-panel[1]/div[1]/div[1]/div[1]/div[1]/input[1]",
-          "BoundingBox": {
-            "XMin": 10,
-            "YMin": 104,
-            "XMax": 269,
-            "YMax": 134
-          }
-        }
-      },
-      "Precondition": {
-        "WaitForTarget": true,
-        "ReadyBeacon": false,
-        "UrlPattern": "http://localhost:4200/app/data-explorer/Data"
-      }
-    },
-    {
-      "Instruction": "The filter 'Employees' in the left sidebar revealed 'Employees' (index 23). I will click it to open the Employees entity grid.",
-      "UrlBefore": "http://localhost:4200/app/data-explorer/Data",
-      "Action": {
-        "Method": "click",
-        "Button": "left",
-        "ClickCount": 1,
-        "Target": {
-          "Role": "button",
-          "Name": "A list of employees across all units of your organization",
-          "Selector": "xpath=/html/body[1]/app-root[1]/mj-explorer-app[1]/div[1]/mj-shell[1]/div[1]/mj-tab-container[1]/div[1]/div[1]/div[1]/mj-data-explorer-resource[1]/div[1]/mj-data-explorer-dashboard[1]/div[1]/mj-split-pane[1]/div[1]/as-split[1]/as-split-area[1]/div[1]/mj-explorer-navigation-panel[1]/div[1]/div[1]/div[3]/div[2]/div[1]/div[2]/div[1]",
-          "BoundingBox": {
-            "XMin": 36,
-            "YMin": 368,
-            "XMax": 269,
-            "YMax": 396
-          }
-        }
-      },
-      "Precondition": {
-        "WaitForTarget": true,
-        "ReadyBeacon": false,
-        "UrlPattern": "http://localhost:4200/app/data-explorer/Data"
       },
       "Postcondition": {
         "UrlPattern": "http://localhost:4200/app/data-explorer/Data?entity=MJ: Employees"
       }
     },
     {
-      "Instruction": "The Employees grid has finished loading. I will click the '+ New' (Create new record) button (index 41) to open the new Employee form.",
+      "Instruction": "We are on the Employees grid. I will click the '+ New' button (index 59) to open the new employee form.",
       "UrlBefore": "http://localhost:4200/app/data-explorer/Data?entity=MJ: Employees",
       "Action": {
         "Method": "click",
@@ -109,12 +43,12 @@
         "UrlPattern": "http://localhost:4200/app/data-explorer/Data?entity=MJ: Employees"
       },
       "Postcondition": {
-        "UrlPattern": "http://localhost:4200/app/data-explorer/record/MJ:%20Employees/new"
+        "UrlPattern": "http://localhost:4200/app/home/record/MJ:%20Employees/new"
       }
     },
     {
-      "Instruction": "The new Employee form has loaded. I will fill First Name, Last Name, and Email, then type 'Evergreen' into the Company ID lookup so we can select 'Evergreen Health' in the next step.",
-      "UrlBefore": "http://localhost:4200/app/data-explorer/record/MJ:%20Employees/new",
+      "Instruction": "The New Employees Record form is loaded. I will fill First Name ('Regression'), Last Name ('Test Employee'), Email ('regression.employee@evergreen-health.example'), and type 'Evergreen' into the Compa",
+      "UrlBefore": "http://localhost:4200/app/home/record/MJ:%20Employees/new",
       "Action": {
         "Method": "type",
         "Text": "Regression",
@@ -134,12 +68,12 @@
       "Precondition": {
         "WaitForTarget": true,
         "ReadyBeacon": false,
-        "UrlPattern": "http://localhost:4200/app/data-explorer/record/MJ:%20Employees/new"
+        "UrlPattern": "http://localhost:4200/app/home/record/MJ:%20Employees/new"
       }
     },
     {
-      "Instruction": "The new Employee form has loaded. I will fill First Name, Last Name, and Email, then type 'Evergreen' into the Company ID lookup so we can select 'Evergreen Health' in the next step.",
-      "UrlBefore": "http://localhost:4200/app/data-explorer/record/MJ:%20Employees/new",
+      "Instruction": "The New Employees Record form is loaded. I will fill First Name ('Regression'), Last Name ('Test Employee'), Email ('regression.employee@evergreen-health.example'), and type 'Evergreen' into the Compa",
+      "UrlBefore": "http://localhost:4200/app/home/record/MJ:%20Employees/new",
       "Action": {
         "Method": "type",
         "Text": "Test Employee",
@@ -162,8 +96,8 @@
       }
     },
     {
-      "Instruction": "The new Employee form has loaded. I will fill First Name, Last Name, and Email, then type 'Evergreen' into the Company ID lookup so we can select 'Evergreen Health' in the next step.",
-      "UrlBefore": "http://localhost:4200/app/data-explorer/record/MJ:%20Employees/new",
+      "Instruction": "The New Employees Record form is loaded. I will fill First Name ('Regression'), Last Name ('Test Employee'), Email ('regression.employee@evergreen-health.example'), and type 'Evergreen' into the Compa",
+      "UrlBefore": "http://localhost:4200/app/home/record/MJ:%20Employees/new",
       "Action": {
         "Method": "type",
         "Text": "regression.employee@evergreen-health.example",
@@ -185,8 +119,8 @@
       }
     },
     {
-      "Instruction": "The new Employee form has loaded. I will fill First Name, Last Name, and Email, then type 'Evergreen' into the Company ID lookup so we can select 'Evergreen Health' in the next step.",
-      "UrlBefore": "http://localhost:4200/app/data-explorer/record/MJ:%20Employees/new",
+      "Instruction": "The New Employees Record form is loaded. I will fill First Name ('Regression'), Last Name ('Test Employee'), Email ('regression.employee@evergreen-health.example'), and type 'Evergreen' into the Compa",
+      "UrlBefore": "http://localhost:4200/app/home/record/MJ:%20Employees/new",
       "Action": {
         "Method": "type",
         "Text": "Evergreen",
@@ -209,8 +143,8 @@
       }
     },
     {
-      "Instruction": "The Company ID lookup dropdown shows 'Evergreen Health' (index 48). I will click it to select the company, then scroll down to find the Title field.",
-      "UrlBefore": "http://localhost:4200/app/data-explorer/record/MJ:%20Employees/new",
+      "Instruction": "The Company ID dropdown is open and shows 'Evergreen Health' at index 45. I will click it to select Evergreen Health, then scroll down to locate the Title field.",
+      "UrlBefore": "http://localhost:4200/app/home/record/MJ:%20Employees/new",
       "Action": {
         "Method": "click",
         "Button": "left",
@@ -219,12 +153,12 @@
       "Precondition": {
         "WaitForTarget": false,
         "ReadyBeacon": false,
-        "UrlPattern": "http://localhost:4200/app/data-explorer/record/MJ:%20Employees/new"
+        "UrlPattern": "http://localhost:4200/app/home/record/MJ:%20Employees/new"
       }
     },
     {
-      "Instruction": "The Company ID lookup dropdown shows 'Evergreen Health' (index 48). I will click it to select the company, then scroll down to find the Title field.",
-      "UrlBefore": "http://localhost:4200/app/data-explorer/record/MJ:%20Employees/new",
+      "Instruction": "The Company ID dropdown is open and shows 'Evergreen Health' at index 45. I will click it to select Evergreen Health, then scroll down to locate the Title field.",
+      "UrlBefore": "http://localhost:4200/app/home/record/MJ:%20Employees/new",
       "Action": {
         "Method": "scroll",
         "DeltaX": 0,
@@ -236,8 +170,8 @@
       }
     },
     {
-      "Instruction": "Company ID is set to 'Evergreen Health' and First Name, Last Name, and Email are filled. I will now enter 'Regression Tester' into the Title field (index 37) and click 'Save Changes' (index 16).",
-      "UrlBefore": "http://localhost:4200/app/data-explorer/record/MJ:%20Employees/new",
+      "Instruction": "Company ID is now set to Evergreen Health, and the Title field is visible at index 34. I will fill Title='Regression Tester' and click 'Save Changes' (index 13).",
+      "UrlBefore": "http://localhost:4200/app/home/record/MJ:%20Employees/new",
       "Action": {
         "Method": "type",
         "Text": "Regression Tester",
@@ -256,12 +190,12 @@
       "Precondition": {
         "WaitForTarget": true,
         "ReadyBeacon": false,
-        "UrlPattern": "http://localhost:4200/app/data-explorer/record/MJ:%20Employees/new"
+        "UrlPattern": "http://localhost:4200/app/home/record/MJ:%20Employees/new"
       }
     },
     {
-      "Instruction": "Company ID is set to 'Evergreen Health' and First Name, Last Name, and Email are filled. I will now enter 'Regression Tester' into the Title field (index 37) and click 'Save Changes' (index 16).",
-      "UrlBefore": "http://localhost:4200/app/data-explorer/record/MJ:%20Employees/new",
+      "Instruction": "Company ID is now set to Evergreen Health, and the Title field is visible at index 34. I will fill Title='Regression Tester' and click 'Save Changes' (index 13).",
+      "UrlBefore": "http://localhost:4200/app/home/record/MJ:%20Employees/new",
       "Action": {
         "Method": "click",
         "Button": "left",
@@ -287,7 +221,7 @@
   "GoalPostconditions": [
     {
       "Kind": "url",
-      "UrlPattern": "http://localhost:4200/app/data-explorer/record/MJ:%20Employees/ID%7C{uuid}",
+      "UrlPattern": "http://localhost:4200/app/home/record/MJ:%20Employees/ID%7C{uuid}",
       "Description": "final URL of the passing run"
     }
   ]

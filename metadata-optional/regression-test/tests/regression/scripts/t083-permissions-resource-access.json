@@ -3,7 +3,7 @@
   "AppBuildHash": "",
   "AppVersion": "",
   "GoalHash": "c856b236",
-  "RecordedAt": "2026-12-21T09:32:53.288Z",
+  "RecordedAt": "2026-12-22T09:52:53.206Z",
   "Viewport": {
     "Width": 1280,
     "Height": 720
@@ -14,7 +14,7 @@
   ],
   "Steps": [
     {
-      "Instruction": "We are already in the Admin app. 'Identity & Access' is not directly visible in the top bar, so it is likely under the 'More navigation items' button [5]. Let's click it.",
+      "Instruction": "We are already in the Admin app. 'Identity & Access' is likely under the 'More navigation items' menu (index 6). Let's click it.",
       "UrlBefore": "http://localhost:4200/app/admin/Overview",
       "Action": {
         "Method": "click",
@@ -39,7 +39,7 @@
       }
     },
     {
-      "Instruction": "The More navigation items menu opened, showing 'Identity & Access' at index 6. I will click it.",
+      "Instruction": "The 'More' menu is open and 'Identity & Access' is visible at index 7. Click it to open Identity & Access.",
       "UrlBefore": "http://localhost:4200/app/admin/Overview",
       "Action": {
         "Method": "click",
@@ -48,7 +48,7 @@
         "Target": {
           "Role": "textbox",
           "Name": "Search everything...",
-          "Selector": "xpath=/html/body[1]/app-root[1]/mj-explorer-app[1]/div[1]/mj-shell[1]/div[1]/header[1]/div[4]/div[1]/mj-search-composite[1]/div[1]/mj-search-input[1]/div[1]/input[1]",
+          "Selector": "xpath=/html/body[1]/app-root[1]/mj-explorer-app[1]/div[1]/mj-shell[1]/div[1]/header[1]/div[3]/div[1]/mj-search-composite[1]/div[1]/mj-search-input[1]/div[1]/input[1]",
           "BoundingBox": {
             "XMin": 847,
             "YMin": 11,
@@ -67,7 +67,7 @@
       }
     },
     {
-      "Instruction": "Identity & Access has loaded. Now I will click 'Resource Access' in the left navigation rail (index 19).",
+      "Instruction": "Identity & Access is loaded. 'Resource Access' is visible under Access Control in the left navigation at index 20. Click it to open Resource Access.",
       "UrlBefore": "http://localhost:4200/app/admin/Identity%20&%20Access?section=users",
       "Action": {
         "Method": "click",
@@ -95,7 +95,7 @@
       }
     },
     {
-      "Instruction": "We are on the Resource Access page. To test (1) domain-switch-populates-types, I will select a different permission domain ('Entity Permissions') in the Permission domain dropdown [25].",
+      "Instruction": "Resource Access page is loaded with Domain dropdown (AI Skill Permissions), Resource Type (AI Skills), and Resource ID input. Next step is behavior 1: change the Domain to a different permission domai",
       "UrlBefore": "http://localhost:4200/app/admin/Identity%20&%20Access?section=resource-access",
       "Action": {
         "Method": "select",
@@ -120,7 +120,7 @@
       }
     },
     {
-      "Instruction": "Domain changed to 'Entity Permissions' and Resource Type cleared from 'AI Skills' to empty. I will click 'Show options' [27] on Resource Type to confirm the options updated, and signal the first check",
+      "Instruction": "Domain changed to 'Entity Permissions' and the prior 'Resource Type' value ('AI Skills') was cleared. I will open the Resource Type combobox to confirm its selectable options updated, and mark the 'do",
       "UrlBefore": "http://localhost:4200/app/admin/Identity%20&%20Access?section=resource-access",
       "Action": {
         "Method": "click",
@@ -149,7 +149,7 @@
       ]
     },
     {
-      "Instruction": "Resource Type is blank and Resource ID is blank. I will click the 'Lookup' button [24] to test the required-field guard (behavior 2).",
+      "Instruction": "The Resource Type combobox is open and populated with Entity Permissions' resource types, confirming domain-switch-populates-types. Now I will click the Lookup button (index 25) while Resource Type an",
       "UrlBefore": "http://localhost:4200/app/admin/Identity%20&%20Access?section=resource-access",
       "Action": {
         "Method": "click",
@@ -172,18 +172,15 @@
         "WaitForTarget": true,
         "ReadyBeacon": false,
         "UrlPattern": "http://localhost:4200/app/admin/Identity%20&%20Access?section=resource-access"
-      },
-      "CheckpointsSeen": [
-        "lookup-requires-type-and-id"
-      ]
+      }
     },
     {
-      "Instruction": "The validation error 'Resource type and resource ID are both required.' is visible, confirming checkpoint 'lookup-requires-type-and-id'. Now I will fill Resource Type [26] with 'Committees: Artifact T",
+      "Instruction": "Clicking Lookup with Resource Type and Resource ID blank produced the validation error 'Resource type and resource ID are both required.' and no grantee table appeared. Behavior 2 is confirmed. Next, ",
       "UrlBefore": "http://localhost:4200/app/admin/Identity%20&%20Access?section=resource-access",
       "Action": {
-        "Method": "type",
-        "Text": "Committees: Artifact Types",
-        "PressEnter": false,
+        "Method": "click",
+        "Button": "left",
+        "ClickCount": 1,
         "Target": {
           "Role": "combobox",
           "Name": "Resource Type",
@@ -201,10 +198,42 @@
         "WaitForTarget": true,
         "ReadyBeacon": false,
         "UrlPattern": "http://localhost:4200/app/admin/Identity%20&%20Access?section=resource-access"
-      }
+      },
+      "CheckpointsSeen": [
+        "lookup-requires-type-and-id"
+      ]
     },
     {
-      "Instruction": "The validation error 'Resource type and resource ID are both required.' is visible, confirming checkpoint 'lookup-requires-type-and-id'. Now I will fill Resource Type [26] with 'Committees: Artifact T",
+      "Instruction": "Select a Resource Type ('Committees: Artifact Types' at index 30), enter a plausible UUID into Resource ID (index 29), and click Lookup (index 25) to run the grantee-resolution lookup.",
+      "UrlBefore": "http://localhost:4200/app/admin/Identity%20&%20Access?section=resource-access",
+      "Action": {
+        "Method": "click",
+        "Button": "left",
+        "ClickCount": 1,
+        "Target": {
+          "Role": "textbox",
+          "Name": "Resource ID",
+          "Selector": "xpath=/html/body[1]/app-root[1]/mj-explorer-app[1]/div[1]/mj-shell[1]/div[1]/mj-tab-container[1]/div[1]/div[1]/div[1]/mj-admin-identity-access[1]/mj-page-layout[1]/mj-page-body[1]/mj-left-nav-content[1]/mj-surface[1]/mj-permissions-resource-access-resource[1]/div[1]/mj-page-header-interior[1]/div[1]/div[2]/div[1]/div[2]/div[1]/input[1]",
+          "Scope": "search:Resource access lookup",
+          "BoundingBox": {
+            "XMin": 959,
+            "YMin": 248,
+            "XMax": 1159,
+            "YMax": 280
+          }
+        }
+      },
+      "Precondition": {
+        "WaitForTarget": true,
+        "ReadyBeacon": false,
+        "UrlPattern": "http://localhost:4200/app/admin/Identity%20&%20Access?section=resource-access"
+      },
+      "CheckpointsSeen": [
+        "lookup-shows-grantees"
+      ]
+    },
+    {
+      "Instruction": "Select a Resource Type ('Committees: Artifact Types' at index 30), enter a plausible UUID into Resource ID (index 29), and click Lookup (index 25) to run the grantee-resolution lookup.",
       "UrlBefore": "http://localhost:4200/app/admin/Identity%20&%20Access?section=resource-access",
       "Action": {
         "Method": "type",
@@ -229,7 +258,7 @@
       }
     },
     {
-      "Instruction": "The validation error 'Resource type and resource ID are both required.' is visible, confirming checkpoint 'lookup-requires-type-and-id'. Now I will fill Resource Type [26] with 'Committees: Artifact T",
+      "Instruction": "Select a Resource Type ('Committees: Artifact Types' at index 30), enter a plausible UUID into Resource ID (index 29), and click Lookup (index 25) to run the grantee-resolution lookup.",
       "UrlBefore": "http://localhost:4200/app/admin/Identity%20&%20Access?section=resource-access",
       "Action": {
         "Method": "click",
@@ -263,8 +292,5 @@
       "UrlPattern": "http://localhost:4200/app/admin/Identity%20&%20Access?domain=Entity Permissions&resourceId={uuid}&resourceType=Committees: Artifact Types&section=resource-access",
       "Description": "final URL of the passing run"
     }
-  ],
-  "EndCheckpoints": [
-    "lookup-shows-grantees"
   ]
 }

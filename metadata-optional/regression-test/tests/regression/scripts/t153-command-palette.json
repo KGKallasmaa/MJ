@@ -3,7 +3,7 @@
   "AppBuildHash": "",
   "AppVersion": "",
   "GoalHash": "3f450218",
-  "RecordedAt": "2026-12-21T09:46:58.134Z",
+  "RecordedAt": "2026-12-22T10:03:50.378Z",
   "Viewport": {
     "Width": 1280,
     "Height": 720
@@ -14,7 +14,7 @@
   ],
   "Steps": [
     {
-      "Instruction": "We are on the Home page. First, I need to open the command palette using Ctrl+/ (ControlOrMeta+/).",
+      "Instruction": "Press Ctrl+/ (or Cmd+/) to open the command palette modal.",
       "UrlBefore": "http://localhost:4200/app/home/Home",
       "Action": {
         "Method": "keypress",
@@ -27,7 +27,7 @@
       }
     },
     {
-      "Instruction": "The command palette is open with the 'Search applications' input at index 35. I will type 'Admin' into it to filter the application list.",
+      "Instruction": "The command palette is open with the 'Search applications...' textbox at index 36. I will type 'Admin' into it to narrow the results list to matching applications.",
       "UrlBefore": "http://localhost:4200/app/home/Home",
       "Action": {
         "Method": "type",
@@ -53,7 +53,7 @@
       }
     },
     {
-      "Instruction": "Typing 'Admin' narrowed the command palette results to Admin, Committee Management, and AI. I will now click the 'Admin' option (index 36) to open the Admin application.",
+      "Instruction": "The command palette has narrowed the results to 'Admin', 'Committee Management', and 'AI'. I will click the 'Admin' option (index 37) to navigate to the Admin application.",
       "UrlBefore": "http://localhost:4200/app/home/Home",
       "Action": {
         "Method": "click",
@@ -73,7 +73,7 @@
       ]
     },
     {
-      "Instruction": "The Admin application has opened, completing the palette-jump-to-app checkpoint. Now I will reopen the command palette using Ctrl+/ to test the no-match state.",
+      "Instruction": "The Admin application has opened and loaded (URL is /app/admin/Overview, top bar shows Admin and Overview). This completes palette-jump-to-app. Next, I will reopen the command palette using Ctrl+/ to ",
       "UrlBefore": "http://localhost:4200/app/admin/Overview",
       "Action": {
         "Method": "keypress",
@@ -86,7 +86,7 @@
       }
     },
     {
-      "Instruction": "The command palette is open with 'Search applications' at index 12. I will type 'zzzqqqxyz' to verify the no-results state.",
+      "Instruction": "The command palette is open with the 'Search applications' textbox at index 13. I will type 'zzzqqqxyz' into it to test the no-match state.",
       "UrlBefore": "http://localhost:4200/app/admin/Overview",
       "Action": {
         "Method": "type",

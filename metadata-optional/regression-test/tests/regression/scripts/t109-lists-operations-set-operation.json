@@ -3,7 +3,7 @@
   "AppBuildHash": "",
   "AppVersion": "",
   "GoalHash": "48df628f",
-  "RecordedAt": "2026-12-21T09:32:27.587Z",
+  "RecordedAt": "2026-12-22T09:59:08.306Z",
   "Viewport": {
     "Width": 1280,
     "Height": 720
@@ -39,7 +39,7 @@
       }
     },
     {
-      "Instruction": "The application switcher is open and Data Explorer is visible as element [11]. I will click it to open Data Explorer.",
+      "Instruction": "The application switcher modal is open and Data Explorer is visible at index 12. Clicking it to switch to Data Explorer.",
       "UrlBefore": "http://localhost:4200/app/home/Home",
       "Action": {
         "Method": "click",
@@ -48,7 +48,7 @@
         "Target": {
           "Role": "button",
           "Name": "Account: Computer Use",
-          "Selector": "xpath=/html/body[1]/app-root[1]/mj-explorer-app[1]/div[1]/mj-shell[1]/div[1]/header[1]/div[4]/div[4]/button[1]",
+          "Selector": "xpath=/html/body[1]/app-root[1]/mj-explorer-app[1]/div[1]/mj-shell[1]/div[1]/header[1]/div[3]/div[4]/button[1]",
           "BoundingBox": {
             "XMin": 1228,
             "YMin": 12,
@@ -67,7 +67,7 @@
       }
     },
     {
-      "Instruction": "We are in Data Explorer. To find the 'Lists' tab, I will click the 'More navigation items' button ('... More 2') in the top navigation bar.",
+      "Instruction": "Data Explorer is loaded. The 'Lists' tab is likely under the 'More 2' navigation items button (index 7). Clicking it to reveal 'Lists'.",
       "UrlBefore": "http://localhost:4200/app/data-explorer/Data",
       "Action": {
         "Method": "click",
@@ -92,7 +92,7 @@
       }
     },
     {
-      "Instruction": "The More navigation dropdown is open and 'Lists' is visible as element [7]. I will click it to open the Lists tab.",
+      "Instruction": "The 'More' dropdown is open and 'Lists' is visible at index 8. Clicking 'Lists' to open the Lists tab.",
       "UrlBefore": "http://localhost:4200/app/data-explorer/Data",
       "Action": {
         "Method": "click",
@@ -101,7 +101,7 @@
         "Target": {
           "Role": "textbox",
           "Name": "Search everything...",
-          "Selector": "xpath=/html/body[1]/app-root[1]/mj-explorer-app[1]/div[1]/mj-shell[1]/div[1]/header[1]/div[4]/div[1]/mj-search-composite[1]/div[1]/mj-search-input[1]/div[1]/input[1]",
+          "Selector": "xpath=/html/body[1]/app-root[1]/mj-explorer-app[1]/div[1]/mj-shell[1]/div[1]/header[1]/div[3]/div[1]/mj-search-composite[1]/div[1]/mj-search-input[1]/div[1]/input[1]",
           "BoundingBox": {
             "XMin": 847,
             "YMin": 11,
@@ -120,7 +120,7 @@
       }
     },
     {
-      "Instruction": "We are on the Lists Hub page. I will click 'Set Operations' (element [16]) in the left navigation rail to open the List Operations page.",
+      "Instruction": "We are on the Lists Hub page. I will click 'Set Operations' in the left navigation rail (index 17) to open the List Operations page.",
       "UrlBefore": "http://localhost:4200/app/data-explorer/Lists",
       "Action": {
         "Method": "click",
@@ -149,12 +149,12 @@
       }
     },
     {
-      "Instruction": "We are on the Set Operations page. I will click the 'Search lists to add...' box (element [19]) in the 'Selected Operands' panel to open the dropdown of lists.",
+      "Instruction": "The Set Operations page is open. I will click and type 'Key' into the 'Search lists to add...' box (index 20) to open the dropdown and filter for 'Key Employees'.",
       "UrlBefore": "http://localhost:4200/app/data-explorer/Lists?section=operations",
       "Action": {
-        "Method": "click",
-        "Button": "left",
-        "ClickCount": 1,
+        "Method": "type",
+        "Text": "Key",
+        "PressEnter": false,
         "Target": {
           "Role": "textbox",
           "Name": "Search lists to add...",
@@ -174,7 +174,7 @@
       }
     },
     {
-      "Instruction": "The dropdown of lists is open and 'Key Employees' is visible as element [22]. I will click it to add it as the first operand.",
+      "Instruction": "Key Employees is visible in the dropdown at index 23. Clicking it to add it as the first operand.",
       "UrlBefore": "http://localhost:4200/app/data-explorer/Lists?section=operations",
       "Action": {
         "Method": "click",
@@ -199,7 +199,7 @@
       }
     },
     {
-      "Instruction": "Key Employees is added (1/4) and the Venn diagram shows a circle with 5 items. Next, I will click the 'Search lists to add...' box (element [21]) to open the dropdown and select 'New Hires'.",
+      "Instruction": "Key Employees is added and the Venn diagram shows a single circle. Now I will click the 'Search lists to add...' box (index 22) to open the dropdown and select 'New Hires'.",
       "UrlBefore": "http://localhost:4200/app/data-explorer/Lists?section=operations",
       "Action": {
         "Method": "click",
@@ -224,7 +224,7 @@
       }
     },
     {
-      "Instruction": "The dropdown is open and 'New Hires' is visible as element [24]. I will click it to add it as the second operand.",
+      "Instruction": "New Hires is visible in the dropdown at index 25. Clicking it to add it as the second operand.",
       "UrlBefore": "http://localhost:4200/app/data-explorer/Lists?section=operations",
       "Action": {
         "Method": "click",
@@ -249,7 +249,7 @@
       }
     },
     {
-      "Instruction": "Both Key Employees and New Hires are added (2/4) and the Venn diagram shows two overlapping circles. Now I will click 'Union All' (element [24]) to run the union operation and check the Results panel.",
+      "Instruction": "New Hires has been added (2/4), the Venn diagram shows two overlapping circles (2, 3, 3), and Quick Operations are visible. Now I will click 'Union All' (index 25) to confirm the Results panel shows '",
       "UrlBefore": "http://localhost:4200/app/data-explorer/Lists?section=operations",
       "Action": {
         "Method": "click",
@@ -274,7 +274,7 @@
       }
     },
     {
-      "Instruction": "The Results panel now shows 'Union (All Records)' with '8 records'. Now I will click 'Intersection' (element [25]) to verify the intersection results.",
+      "Instruction": "The Results panel now shows 'Union (All Records)' with '8 records'. Next, I will click 'Intersection' (index 26) to confirm it shows 'Intersection (Common Records)' with 3 records.",
       "UrlBefore": "http://localhost:4200/app/data-explorer/Lists?section=operations",
       "Action": {
         "Method": "click",

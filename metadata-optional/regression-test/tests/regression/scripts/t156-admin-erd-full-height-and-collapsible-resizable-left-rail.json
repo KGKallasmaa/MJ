@@ -3,7 +3,7 @@
   "AppBuildHash": "",
   "AppVersion": "",
   "GoalHash": "1e83c680",
-  "RecordedAt": "2026-12-21T09:50:14.120Z",
+  "RecordedAt": "2026-12-22T10:12:24.328Z",
   "Viewport": {
     "Width": 1280,
     "Height": 720
@@ -14,7 +14,7 @@
   ],
   "Steps": [
     {
-      "Instruction": "Click the application switcher dropdown to switch from Admin to Data Explorer.",
+      "Instruction": "Click the application switcher dropdown to switch to Data Explorer.",
       "UrlBefore": "http://localhost:4200/app/admin/Overview",
       "Action": {
         "Method": "click",
@@ -39,7 +39,7 @@
       }
     },
     {
-      "Instruction": "The application switcher modal is open and 'Data Explorer' is visible at index 12. Clicking it to switch to Data Explorer.",
+      "Instruction": "The application launcher is open and 'Data Explorer' is visible at index 13. I will click it to switch to Data Explorer.",
       "UrlBefore": "http://localhost:4200/app/admin/Overview",
       "Action": {
         "Method": "click",
@@ -67,7 +67,7 @@
       }
     },
     {
-      "Instruction": "We are now in Data Explorer. To open the 'ERD' tab, let's click the 'More navigation items' button (index 6) in the top bar.",
+      "Instruction": "Data Explorer has finished loading. I will click 'More navigation items' (index 7) to find and open the 'ERD' tab.",
       "UrlBefore": "http://localhost:4200/app/data-explorer/Data",
       "Action": {
         "Method": "click",
@@ -92,7 +92,7 @@
       }
     },
     {
-      "Instruction": "The 'More' dropdown is open and 'ERD' is visible at index 8. Clicking it to open the ERD tab in Data Explorer.",
+      "Instruction": "The 'More' dropdown is open and 'ERD' is visible at index 9. I will click it to open the ERD tab.",
       "UrlBefore": "http://localhost:4200/app/data-explorer/Data",
       "Action": {
         "Method": "click",
@@ -101,7 +101,7 @@
         "Target": {
           "Role": "button",
           "Name": "Notifications",
-          "Selector": "xpath=/html/body[1]/app-root[1]/mj-explorer-app[1]/div[1]/mj-shell[1]/div[1]/header[1]/div[4]/div[2]/button[1]",
+          "Selector": "xpath=/html/body[1]/app-root[1]/mj-explorer-app[1]/div[1]/mj-shell[1]/div[1]/header[1]/div[3]/div[2]/button[1]",
           "BoundingBox": {
             "XMin": 1080,
             "YMin": 10,
@@ -120,7 +120,7 @@
       }
     },
     {
-      "Instruction": "The ERD tab is open in Data Explorer. The Entity Filters panel and the ERD canvas appear to extend to the bottom of the viewport (the diagram continues past the bottom edge at y=720, and the filter pa",
+      "Instruction": "The ERD tab is loaded and both the Entity Filters panel and the Entity Relationship Diagram canvas extend all the way down to the bottom of the viewport. Now I will click the application switcher drop",
       "UrlBefore": "http://localhost:4200/app/data-explorer/ERD",
       "Action": {
         "Method": "click",
@@ -145,7 +145,7 @@
       }
     },
     {
-      "Instruction": "The application switcher modal is open. 'Admin' is listed at index 34. Clicking it will switch to the Admin application.",
+      "Instruction": "The application launcher is open and 'Admin' is at index 35. I will click it to switch to the Admin application.",
       "UrlBefore": "http://localhost:4200/app/data-explorer/ERD",
       "Action": {
         "Method": "click",
@@ -162,7 +162,7 @@
       }
     },
     {
-      "Instruction": "We are in the Admin application. To open 'System & Dev', let's click the 'More navigation items' button (index 5) in the top bar.",
+      "Instruction": "We are in the Admin application. I will click 'More navigation items' (index 6) to find and open 'System & Dev'.",
       "UrlBefore": "http://localhost:4200/app/admin/Overview",
       "Action": {
         "Method": "click",
@@ -187,7 +187,7 @@
       }
     },
     {
-      "Instruction": "The 'More' dropdown is open and 'System & Dev' is visible at index 7. Clicking it to open System & Dev.",
+      "Instruction": "The 'More' dropdown is open and 'System & Dev' is at index 8. I will click it to open System & Dev.",
       "UrlBefore": "http://localhost:4200/app/admin/Overview",
       "Action": {
         "Method": "click",
@@ -196,7 +196,7 @@
         "Target": {
           "Role": "button",
           "Name": "Notifications",
-          "Selector": "xpath=/html/body[1]/app-root[1]/mj-explorer-app[1]/div[1]/mj-shell[1]/div[1]/header[1]/div[4]/div[2]/button[1]",
+          "Selector": "xpath=/html/body[1]/app-root[1]/mj-explorer-app[1]/div[1]/mj-shell[1]/div[1]/header[1]/div[3]/div[2]/button[1]",
           "BoundingBox": {
             "XMin": 1080,
             "YMin": 10,
@@ -215,7 +215,7 @@
       }
     },
     {
-      "Instruction": "System & Dev is now open. Next, click the 'Collapse navigation' button (index 11) at the top of the left navigation rail to collapse it to a slim icon-only strip.",
+      "Instruction": "System & Dev has loaded. I will click the 'Collapse navigation' button (index 12) to verify the left rail collapses to an icon-only strip.",
       "UrlBefore": "http://localhost:4200/app/admin/System%20&%20Dev?section=observatory",
       "Action": {
         "Method": "click",
@@ -240,7 +240,7 @@
       }
     },
     {
-      "Instruction": "The left navigation rail is currently collapsed to an icon-only strip. I will click 'Expand navigation' (index 11) to restore the full left rail.",
+      "Instruction": "The left rail collapsed to a slim icon-only strip and the workspace expanded horizontally. Now I will click the 'Expand navigation' button (index 12) to restore the full left rail.",
       "UrlBefore": "http://localhost:4200/app/admin/System%20&%20Dev?section=observatory",
       "Action": {
         "Method": "click",
@@ -265,7 +265,7 @@
       }
     },
     {
-      "Instruction": "The left rail is now fully expanded with labels visible (Health & Probes, etc.). The rail's right-edge separator 'Resize navigation rail' is at index 23, located around x=240, y=430 in screenshot pixe",
+      "Instruction": "The left rail is restored to its full width. Now I will click the vertical separator resize handle (index 25) to focus it, press Shift+ArrowRight 3 times to widen it visibly, and wait 2 seconds for us",
       "UrlBefore": "http://localhost:4200/app/admin/System%20&%20Dev?section=observatory",
       "Action": {
         "Method": "click",
@@ -290,20 +290,7 @@
       }
     },
     {
-      "Instruction": "The separator 'Resize navigation rail' is now focused (visible blue indicator). I will press Shift+ArrowRight 3 times to widen the left rail, then wait 2 seconds for user preferences to save.",
-      "UrlBefore": "http://localhost:4200/app/admin/System%20&%20Dev?section=observatory",
-      "Action": {
-        "Method": "keypress",
-        "Key": "Shift+ArrowRight"
-      },
-      "Precondition": {
-        "WaitForTarget": false,
-        "ReadyBeacon": false,
-        "UrlPattern": "http://localhost:4200/app/admin/System%20&%20Dev?section=observatory"
-      }
-    },
-    {
-      "Instruction": "The separator 'Resize navigation rail' is now focused (visible blue indicator). I will press Shift+ArrowRight 3 times to widen the left rail, then wait 2 seconds for user preferences to save.",
+      "Instruction": "The left rail is restored to its full width. Now I will click the vertical separator resize handle (index 25) to focus it, press Shift+ArrowRight 3 times to widen it visibly, and wait 2 seconds for us",
       "UrlBefore": "http://localhost:4200/app/admin/System%20&%20Dev?section=observatory",
       "Action": {
         "Method": "keypress",
@@ -315,7 +302,7 @@
       }
     },
     {
-      "Instruction": "The separator 'Resize navigation rail' is now focused (visible blue indicator). I will press Shift+ArrowRight 3 times to widen the left rail, then wait 2 seconds for user preferences to save.",
+      "Instruction": "The left rail is restored to its full width. Now I will click the vertical separator resize handle (index 25) to focus it, press Shift+ArrowRight 3 times to widen it visibly, and wait 2 seconds for us",
       "UrlBefore": "http://localhost:4200/app/admin/System%20&%20Dev?section=observatory",
       "Action": {
         "Method": "keypress",
@@ -327,7 +314,19 @@
       }
     },
     {
-      "Instruction": "We pressed Shift+ArrowRight 3 times and waited 2 seconds. Now reload the page to verify whether the resized left rail width persists across the reload.",
+      "Instruction": "The left rail is restored to its full width. Now I will click the vertical separator resize handle (index 25) to focus it, press Shift+ArrowRight 3 times to widen it visibly, and wait 2 seconds for us",
+      "UrlBefore": "http://localhost:4200/app/admin/System%20&%20Dev?section=observatory",
+      "Action": {
+        "Method": "keypress",
+        "Key": "Shift+ArrowRight"
+      },
+      "Precondition": {
+        "WaitForTarget": false,
+        "ReadyBeacon": false
+      }
+    },
+    {
+      "Instruction": "The resize handle is focused (blue bar visible). The previous batch stopped before the 2-second wait. I will wait 2 seconds for user preferences to save, then refresh the page to verify persistence.",
       "UrlBefore": "http://localhost:4200/app/admin/System%20&%20Dev?section=observatory",
       "Action": {
         "Method": "refresh"

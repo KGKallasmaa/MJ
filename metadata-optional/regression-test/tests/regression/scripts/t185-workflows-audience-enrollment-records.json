@@ -3,7 +3,7 @@
   "AppBuildHash": "",
   "AppVersion": "",
   "GoalHash": "a7b8b8d8",
-  "RecordedAt": "2026-12-21T09:58:06.714Z",
+  "RecordedAt": "2026-12-22T10:20:03.268Z",
   "Viewport": {
     "Width": 1280,
     "Height": 720
@@ -14,7 +14,7 @@
   ],
   "Steps": [
     {
-      "Instruction": "I am on the Workflow Enrollments grid (0 records). I will click the '+ New' (Create new record) button [58] as the only action of this step to open a new Workflow Enrollments form.",
+      "Instruction": "We are on the Workflow Enrollments grid (0 records). Clicking the '+ New' (Create new record) button [60] as the only action of this step.",
       "UrlBefore": "http://localhost:4200/app/data-explorer/Data?entity=MJ: Workflow Enrollments",
       "Action": {
         "Method": "click",
@@ -31,7 +31,7 @@
       }
     },
     {
-      "Instruction": "The new Workflow Enrollments form is open. I can see Enrollment Source shows 'Manual' and Status shows 'Active'. I will click the Enrollment Source dropdown [19] as the only action of this step to ope",
+      "Instruction": "The new Workflow Enrollments form is loaded. Enrollment Source shows 'Manual' and Status shows 'Active'. Clicking the Enrollment Source dropdown [21] as the only action of this step to open it.",
       "UrlBefore": "http://localhost:4200/app/home/record/MJ:%20Workflow%20Enrollments/new",
       "Action": {
         "Method": "click",
@@ -43,9 +43,9 @@
           "Selector": "xpath=/html/body[1]/app-root[1]/mj-explorer-app[1]/div[1]/mj-shell[1]/div[1]/mj-tab-container[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/section[2]/div[1]/div[1]/div[1]/mj-record-resource[1]/mj-single-record[1]/mj-entity-form-host[1]/gen-mjworkflowenrollment-form[1]/mj-record-form-container[1]/div[1]/div[1]/div[1]/div[1]/mj-collapsible-panel[1]/div[1]/div[2]/div[1]/mj-form-field[5]/div[1]/div[2]/div[1]",
           "BoundingBox": {
             "XMin": 447,
-            "YMin": 486,
+            "YMin": 533,
             "XMax": 1027,
-            "YMax": 513
+            "YMax": 560
           }
         }
       },
@@ -56,7 +56,7 @@
       }
     },
     {
-      "Instruction": "The Enrollment Source dropdown is open. I will click 'List' [32] to select it.",
+      "Instruction": "The Enrollment Source dropdown is open. Clicking 'List' [34] to select it.",
       "UrlBefore": "http://localhost:4200/app/home/record/MJ:%20Workflow%20Enrollments/new",
       "Action": {
         "Method": "click",
@@ -70,7 +70,7 @@
       }
     },
     {
-      "Instruction": "Enrollment Source is now set to 'List'. I will click the Status dropdown [21] as the only action of this step to open it and leave it open.",
+      "Instruction": "Enrollment Source now shows 'List'. Next, I will click the Status dropdown [23] (currently showing 'Active') as the only action of this step to open it and leave it open.",
       "UrlBefore": "http://localhost:4200/app/home/record/MJ:%20Workflow%20Enrollments/new",
       "Action": {
         "Method": "click",
@@ -82,9 +82,50 @@
           "Selector": "xpath=/html/body[1]/app-root[1]/mj-explorer-app[1]/div[1]/mj-shell[1]/div[1]/mj-tab-container[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/section[2]/div[1]/div[1]/div[1]/mj-record-resource[1]/mj-single-record[1]/mj-entity-form-host[1]/gen-mjworkflowenrollment-form[1]/mj-record-form-container[1]/div[1]/div[1]/div[1]/div[1]/mj-collapsible-panel[1]/div[1]/div[2]/div[1]/mj-form-field[7]/div[1]/div[2]/div[1]",
           "BoundingBox": {
             "XMin": 447,
-            "YMin": 572,
+            "YMin": 619,
             "XMax": 1027,
-            "YMax": 599
+            "YMax": 646
+          }
+        }
+      },
+      "Precondition": {
+        "WaitForTarget": true,
+        "ReadyBeacon": false,
+        "UrlPattern": "http://localhost:4200/app/home/record/MJ:%20Workflow%20Enrollments/new"
+      }
+    },
+    {
+      "Instruction": "The Interactive Elements list shows [39] div \"Exited Goal\", which is currently scrolled out of view in the open Status dropdown. I will scroll down inside the dropdown (at X=500, Y=700) to reveal 'Exi",
+      "UrlBefore": "http://localhost:4200/app/home/record/MJ:%20Workflow%20Enrollments/new",
+      "Action": {
+        "Method": "scroll",
+        "DeltaX": 0,
+        "DeltaY": 144,
+        "PointX": 640,
+        "PointY": 504
+      },
+      "Precondition": {
+        "WaitForTarget": false,
+        "ReadyBeacon": false,
+        "UrlPattern": "http://localhost:4200/app/home/record/MJ:%20Workflow%20Enrollments/new"
+      }
+    },
+    {
+      "Instruction": "The Status dropdown closed after the previous scroll action. I will click the Status dropdown [23] to open it again.",
+      "UrlBefore": "http://localhost:4200/app/home/record/MJ:%20Workflow%20Enrollments/new",
+      "Action": {
+        "Method": "click",
+        "Button": "left",
+        "ClickCount": 1,
+        "Target": {
+          "Role": "div",
+          "Name": "Active",
+          "Selector": "xpath=/html/body[1]/app-root[1]/mj-explorer-app[1]/div[1]/mj-shell[1]/div[1]/mj-tab-container[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/section[2]/div[1]/div[1]/div[1]/mj-record-resource[1]/mj-single-record[1]/mj-entity-form-host[1]/gen-mjworkflowenrollment-form[1]/mj-record-form-container[1]/div[1]/div[1]/div[1]/div[1]/mj-collapsible-panel[1]/div[1]/div[2]/div[1]/mj-form-field[7]/div[1]/div[2]/div[1]",
+          "BoundingBox": {
+            "XMin": 447,
+            "YMin": 619,
+            "XMax": 1027,
+            "YMax": 646
           }
         }
       },

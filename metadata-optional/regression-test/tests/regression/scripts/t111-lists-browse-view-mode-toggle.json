@@ -3,7 +3,7 @@
   "AppBuildHash": "",
   "AppVersion": "",
   "GoalHash": "2014cf53",
-  "RecordedAt": "2026-12-21T09:42:44.516Z",
+  "RecordedAt": "2026-12-22T10:05:40.138Z",
   "Viewport": {
     "Width": 1280,
     "Height": 720
@@ -14,7 +14,7 @@
   ],
   "Steps": [
     {
-      "Instruction": "I need to open the application switcher dropdown next to the logo to select Data Explorer.",
+      "Instruction": "Click the application switcher dropdown next to the logo to select Data Explorer.",
       "UrlBefore": "http://localhost:4200/app/home/Home",
       "Action": {
         "Method": "click",
@@ -39,7 +39,7 @@
       }
     },
     {
-      "Instruction": "The application switcher is open and 'Data Explorer' is visible as link [11]. I will click it to open Data Explorer.",
+      "Instruction": "The application switcher is open and Data Explorer is visible at index 12. I will click it to open Data Explorer.",
       "UrlBefore": "http://localhost:4200/app/home/Home",
       "Action": {
         "Method": "click",
@@ -47,13 +47,13 @@
         "ClickCount": 1,
         "Target": {
           "Role": "button",
-          "Name": "Account: Computer Use",
-          "Selector": "xpath=/html/body[1]/app-root[1]/mj-explorer-app[1]/div[1]/mj-shell[1]/div[1]/header[1]/div[4]/div[4]/button[1]",
+          "Name": "Library",
+          "Selector": "xpath=/html/body[1]/app-root[1]/mj-explorer-app[1]/div[1]/mj-shell[1]/div[1]/header[1]/div[3]/div[3]/button[2]",
           "BoundingBox": {
-            "XMin": 1228,
-            "YMin": 12,
-            "XMax": 1264,
-            "YMax": 48
+            "XMin": 1172,
+            "YMin": 10,
+            "XMax": 1212,
+            "YMax": 50
           }
         }
       },
@@ -67,7 +67,7 @@
       }
     },
     {
-      "Instruction": "We are in Data Explorer. The 'Lists' tab is not directly visible in the top bar, so it is likely under the '... More 2' button ([6]). I will click it to reveal the remaining navigation items.",
+      "Instruction": "Data Explorer is loaded. The 'Lists' tab is not directly visible in the top bar, so it is likely under the 'More' navigation items menu (index 7). I will click index 7 to open it.",
       "UrlBefore": "http://localhost:4200/app/data-explorer/Data",
       "Action": {
         "Method": "click",
@@ -92,7 +92,7 @@
       }
     },
     {
-      "Instruction": "The 'More' dropdown is open and 'Lists' is visible as link [7]. I will click it to open the Lists tab.",
+      "Instruction": "The 'More' dropdown is open and 'Lists' is visible at index 8. I will click it to open the Lists tab.",
       "UrlBefore": "http://localhost:4200/app/data-explorer/Data",
       "Action": {
         "Method": "click",
@@ -101,7 +101,7 @@
         "Target": {
           "Role": "textbox",
           "Name": "Search everything...",
-          "Selector": "xpath=/html/body[1]/app-root[1]/mj-explorer-app[1]/div[1]/mj-shell[1]/div[1]/header[1]/div[4]/div[1]/mj-search-composite[1]/div[1]/mj-search-input[1]/div[1]/input[1]",
+          "Selector": "xpath=/html/body[1]/app-root[1]/mj-explorer-app[1]/div[1]/mj-shell[1]/div[1]/header[1]/div[3]/div[1]/mj-search-composite[1]/div[1]/mj-search-input[1]/div[1]/input[1]",
           "BoundingBox": {
             "XMin": 847,
             "YMin": 11,
@@ -120,7 +120,7 @@
       }
     },
     {
-      "Instruction": "The Lists page has loaded on 'All Lists'. I will click the 'Card view' button ([23]) in the toolbar to ensure we are in card layout, before switching to the hierarchy/category layout.",
+      "Instruction": "The Lists Hub 'All Lists' section is now open. I will click the 'Card view' toggle button (index 24) to switch to the card layout.",
       "UrlBefore": "http://localhost:4200/app/data-explorer/Lists",
       "Action": {
         "Method": "click",
@@ -145,7 +145,7 @@
       }
     },
     {
-      "Instruction": "Card view ([23]) is currently selected. Now I will click 'Category view' ([24]) to switch to the hierarchy layout.",
+      "Instruction": "The Card view toggle is now active. Next, I will click the Category view (hierarchy layout) toggle button at index 25.",
       "UrlBefore": "http://localhost:4200/app/data-explorer/Lists",
       "Action": {
         "Method": "click",
@@ -170,7 +170,7 @@
       }
     },
     {
-      "Instruction": "The hierarchy/category view toggle ([24]) is now active, but 'No Results Found' is displayed. Following the feedback, I will click 'Reset filters' ([25]) so the lists are displayed.",
+      "Instruction": "The feedback indicates that active filters are hiding the 10 lists. I will click the 'Reset filters' button (index 26) to clear the filters and display the lists in the folder-grouped hierarchy layout",
       "UrlBefore": "http://localhost:4200/app/data-explorer/Lists",
       "Action": {
         "Method": "click",
@@ -182,9 +182,9 @@
           "Selector": "xpath=/html/body[1]/app-root[1]/mj-explorer-app[1]/div[1]/mj-shell[1]/div[1]/mj-tab-container[1]/div[1]/div[1]/div[1]/mj-lists-hub-resource[1]/div[1]/mj-split-pane[1]/div[1]/as-split[1]/as-split-area[2]/div[1]/div[1]/mj-lists-browse-resource[1]/div[1]/div[1]/mj-empty-state[1]/div[1]/button[1]",
           "BoundingBox": {
             "XMin": 691,
-            "YMin": 460,
+            "YMin": 459,
             "XMax": 843,
-            "YMax": 504
+            "YMax": 503
           }
         }
       },
@@ -195,32 +195,7 @@
       }
     },
     {
-      "Instruction": "Clicking 'Reset filters' did not clear the 'No Results Found' state even though the page says '10 lists you own or can see'. I will click 'Refresh' ([18]) to reload the lists in the hierarchy view.",
-      "UrlBefore": "http://localhost:4200/app/data-explorer/Lists",
-      "Action": {
-        "Method": "click",
-        "Button": "left",
-        "ClickCount": 1,
-        "Target": {
-          "Role": "button",
-          "Name": "New List",
-          "Selector": "xpath=/html/body[1]/app-root[1]/mj-explorer-app[1]/div[1]/mj-shell[1]/div[1]/mj-tab-container[1]/div[1]/div[1]/div[1]/mj-lists-hub-resource[1]/div[1]/mj-split-pane[1]/div[1]/as-split[1]/as-split-area[2]/div[1]/div[1]/mj-lists-browse-resource[1]/div[1]/mj-page-header-interior[1]/div[1]/div[1]/div[3]/div[1]/button[1]",
-          "BoundingBox": {
-            "XMin": 1140,
-            "YMin": 114,
-            "XMax": 1247,
-            "YMax": 147
-          }
-        }
-      },
-      "Precondition": {
-        "WaitForTarget": true,
-        "ReadyBeacon": false,
-        "UrlPattern": "http://localhost:4200/app/data-explorer/Lists"
-      }
-    },
-    {
-      "Instruction": "Following the feedback, I will click the 'Filters' button ([21]) to check if any filter is still active and clear it.",
+      "Instruction": "Clicking 'Reset filters' did not clear the active filters (still showing '0 of 10 lists' and 'No Results Found'). I will click the 'Filters' button (index 22) to see what filters are active and clear ",
       "UrlBefore": "http://localhost:4200/app/data-explorer/Lists",
       "Action": {
         "Method": "click",
@@ -245,7 +220,7 @@
       }
     },
     {
-      "Instruction": "The Filters dropdown is open and shows OWNER is set to 'My Lists', which explains why 0 of 10 lists are displayed. I will click the Owner combobox ([27]) to change it to show all lists.",
+      "Instruction": "The Filters popover shows that the 'OWNER' filter is set to 'My Lists', which is why 0 of 10 lists are shown. I will click the Owner combobox (index 28) to change it to show all lists.",
       "UrlBefore": "http://localhost:4200/app/data-explorer/Lists",
       "Action": {
         "Method": "click",
@@ -271,7 +246,7 @@
       }
     },
     {
-      "Instruction": "The Owner dropdown is open. I will select 'All Lists' ([37]) so that the 10 lists are displayed in the hierarchy layout.",
+      "Instruction": "The Owner dropdown is open. I will select 'All Lists' (index 38) so that all 10 lists are displayed instead of 0.",
       "UrlBefore": "http://localhost:4200/app/data-explorer/Lists",
       "Action": {
         "Method": "click",
@@ -287,6 +262,31 @@
             "YMin": 251,
             "XMax": 1122,
             "YMax": 273
+          }
+        }
+      },
+      "Precondition": {
+        "WaitForTarget": true,
+        "ReadyBeacon": false,
+        "UrlPattern": "http://localhost:4200/app/data-explorer/Lists"
+      }
+    },
+    {
+      "Instruction": "All 10 lists are now visible in the folder-grouped hierarchy layout (Uncategorized, Companies, My Employees). I will click the 'Filters' button (index 22) to close the Filters popover so the hierarchy",
+      "UrlBefore": "http://localhost:4200/app/data-explorer/Lists",
+      "Action": {
+        "Method": "click",
+        "Button": "left",
+        "ClickCount": 1,
+        "Target": {
+          "Role": "button",
+          "Name": "Filters\n1",
+          "Selector": "xpath=/html/body[1]/app-root[1]/mj-explorer-app[1]/div[1]/mj-shell[1]/div[1]/mj-tab-container[1]/div[1]/div[1]/div[1]/mj-lists-hub-resource[1]/div[1]/mj-split-pane[1]/div[1]/as-split[1]/as-split-area[2]/div[1]/div[1]/mj-lists-browse-resource[1]/div[1]/mj-page-header-interior[1]/div[1]/div[2]/div[1]/mj-filter-popover[1]/button[1]",
+          "BoundingBox": {
+            "XMin": 1011,
+            "YMin": 198,
+            "XMax": 1139,
+            "YMax": 232
           }
         }
       },

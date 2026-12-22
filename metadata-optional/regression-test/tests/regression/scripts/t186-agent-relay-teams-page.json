@@ -3,7 +3,7 @@
   "AppBuildHash": "",
   "AppVersion": "",
   "GoalHash": "f9428a0c",
-  "RecordedAt": "2026-12-21T09:46:40.735Z",
+  "RecordedAt": "2026-12-22T10:07:24.584Z",
   "Viewport": {
     "Width": 1280,
     "Height": 720
@@ -14,7 +14,7 @@
   ],
   "Steps": [
     {
-      "Instruction": "Click the application switcher button to open the list of applications and find Agent Relay.",
+      "Instruction": "I need to open the Agent Relay app. I will click the application switcher button in the top bar to see the list of applications.",
       "UrlBefore": "http://localhost:4200/app/home/Home",
       "Action": {
         "Method": "click",
@@ -39,7 +39,7 @@
       }
     },
     {
-      "Instruction": "The application switcher modal is open, and 'Agent Relay' is present in the interactive elements list at index 40. I will click it to open the Agent Relay app.",
+      "Instruction": "The application launcher is open and 'Agent Relay' is listed as element [41]. I will click it to open the Agent Relay app.",
       "UrlBefore": "http://localhost:4200/app/home/Home",
       "Action": {
         "Method": "click",

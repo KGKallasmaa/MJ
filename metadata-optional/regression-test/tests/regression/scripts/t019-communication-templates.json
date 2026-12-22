@@ -3,7 +3,7 @@
   "AppBuildHash": "",
   "AppVersion": "",
   "GoalHash": "aab481bd",
-  "RecordedAt": "2026-11-22T20:43:27.328Z",
+  "RecordedAt": "2026-12-22T09:34:58.710Z",
   "Viewport": {
     "Width": 1280,
     "Height": 720
@@ -14,8 +14,8 @@
   ],
   "Steps": [
     {
-      "Instruction": "We are currently in the Communication app on the Monitor tab. 'Templates' is likely under the 'More navigation items' menu in the top bar.",
-      "UrlBefore": "http://localhost:4200/app/communication",
+      "Instruction": "We are already in the Communication app. I need to open its Templates section, which is likely under the 'More 5' navigation menu.",
+      "UrlBefore": "http://localhost:4200/app/communication/Monitor",
       "Action": {
         "Method": "click",
         "Button": "left",
@@ -23,51 +23,51 @@
         "Target": {
           "Role": "button",
           "Name": "More navigation items",
-          "Selector": "xpath=/html/body[1]/app-root[1]/mj-explorer-app[1]/div[1]/mj-shell[1]/div[1]/header[1]/mj-app-nav[1]/nav[1]/div[4]",
+          "Selector": "xpath=/html/body[1]/app-root[1]/mj-explorer-app[1]/div[1]/mj-shell[1]/div[1]/header[1]/mj-app-nav[1]/nav[1]/div[3]",
           "BoundingBox": {
-            "XMin": 671,
+            "XMin": 596,
             "YMin": 13,
-            "XMax": 786,
-            "YMax": 46
+            "XMax": 713,
+            "YMax": 47
           }
         }
       },
       "Precondition": {
         "WaitForTarget": true,
         "ReadyBeacon": false,
-        "UrlPattern": "http://localhost:4200/app/communication"
+        "UrlPattern": "http://localhost:4200/app/communication/Monitor"
       }
     },
     {
-      "Instruction": "The 'More' menu is open, and 'Templates' is visible in the dropdown menu. I will click on 'Templates' (Index 8).",
-      "UrlBefore": "http://localhost:4200/app/communication",
+      "Instruction": "The More navigation menu is open and shows Templates at index 9. I will click it to open the Templates section.",
+      "UrlBefore": "http://localhost:4200/app/communication/Monitor",
       "Action": {
         "Method": "click",
         "Button": "left",
         "ClickCount": 1,
         "Target": {
-          "Role": "link",
-          "Name": "Templates",
-          "Selector": "xpath=/html/body[1]/app-root[1]/mj-explorer-app[1]/div[1]/mj-shell[1]/div[1]/header[1]/mj-app-nav[1]/div[1]/div[2]",
+          "Role": "button",
+          "Name": "Chat",
+          "Selector": "xpath=/html/body[1]/app-root[1]/mj-explorer-app[1]/div[1]/mj-shell[1]/div[1]/header[1]/div[3]/div[3]/button[1]",
           "BoundingBox": {
-            "XMin": 625,
-            "YMin": 96,
-            "XMax": 823,
-            "YMax": 133
+            "XMin": 1128,
+            "YMin": 10,
+            "XMax": 1168,
+            "YMax": 50
           }
         }
       },
       "Precondition": {
         "WaitForTarget": true,
         "ReadyBeacon": false,
-        "UrlPattern": "http://localhost:4200/app/communication"
+        "UrlPattern": "http://localhost:4200/app/communication/Monitor"
       },
       "Postcondition": {
         "UrlPattern": "http://localhost:4200/app/communication/Templates"
       }
     },
     {
-      "Instruction": "The templates list is rendered with multiple template cards. Now I need to open one template (e.g., 'Agent Completion - Email' at index 17) to confirm its detail view shows the 'Contents' section with",
+      "Instruction": "The Templates section is open and shows many template cards. I will click the first template card ('Actions Search', index 45) to open its editor/detail view.",
       "UrlBefore": "http://localhost:4200/app/communication/Templates",
       "Action": {
         "Method": "click",
@@ -75,13 +75,12 @@
         "ClickCount": 1,
         "Target": {
           "Role": "div",
-          "Name": "Agent Completion - Email\nUncategorized\nEmail template for AI agent completion notifications\nContent\nUpdated Feb 6, 2026",
-          "Selector": "xpath=/html/body[1]/app-root[1]/mj-explorer-app[1]/div[1]/mj-shell[1]/div[1]/mj-tab-container[1]/div[1]/div[1]/div[1]/mj-communication-templates-resource[1]/mj-page-layout[1]/mj-page-body[1]/div[1]/div[4]",
+          "Selector": "xpath=/html/body[1]/app-root[1]/mj-explorer-app[1]/mj-chat-agents-overlay[1]/div[1]",
           "BoundingBox": {
-            "XMin": 24,
-            "YMin": 403,
-            "XMax": 424,
-            "YMax": 545
+            "XMin": 1200,
+            "YMin": 640,
+            "XMax": 1256,
+            "YMax": 696
           }
         }
       },

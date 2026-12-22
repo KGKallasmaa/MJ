@@ -3,7 +3,7 @@
   "AppBuildHash": "",
   "AppVersion": "",
   "GoalHash": "d73c8ab3",
-  "RecordedAt": "2026-12-21T09:31:04.521Z",
+  "RecordedAt": "2026-12-22T09:57:46.520Z",
   "Viewport": {
     "Width": 1280,
     "Height": 720
@@ -39,7 +39,7 @@
       }
     },
     {
-      "Instruction": "The application switcher modal is open and Admin is in the interactive elements list at index 32. Clicking it will switch to the Admin application.",
+      "Instruction": "The application launcher modal is open, and 'Admin' is listed as element [33]. Clicking it will switch to the Admin application.",
       "UrlBefore": "http://localhost:4200/app/home/Home",
       "Action": {
         "Method": "click",
@@ -56,7 +56,7 @@
       }
     },
     {
-      "Instruction": "We are in the Admin app. I will click 'More navigation items' (index 5) in the top navigation bar to find and open 'System & Dev'.",
+      "Instruction": "We are in the Admin application. To open 'System & Dev', I will click the 'More navigation items' button ('... More 2') in the top navigation bar.",
       "UrlBefore": "http://localhost:4200/app/admin/Overview",
       "Action": {
         "Method": "click",
@@ -81,7 +81,7 @@
       }
     },
     {
-      "Instruction": "The More dropdown is open and 'System & Dev' is visible at index 7. Clicking it will open the System & Dev section.",
+      "Instruction": "The 'More 2' dropdown is open, showing 'System & Dev' as element [8]. Clicking it will open the System & Dev section.",
       "UrlBefore": "http://localhost:4200/app/admin/Overview",
       "Action": {
         "Method": "click",
@@ -90,7 +90,7 @@
         "Target": {
           "Role": "button",
           "Name": "Notifications",
-          "Selector": "xpath=/html/body[1]/app-root[1]/mj-explorer-app[1]/div[1]/mj-shell[1]/div[1]/header[1]/div[4]/div[2]/button[1]",
+          "Selector": "xpath=/html/body[1]/app-root[1]/mj-explorer-app[1]/div[1]/mj-shell[1]/div[1]/header[1]/div[3]/div[2]/button[1]",
           "BoundingBox": {
             "XMin": 1080,
             "YMin": 10,
@@ -109,7 +109,7 @@
       }
     },
     {
-      "Instruction": "We are in System & Dev. Index 22 is 'Runtime Inspector' under Developer Tools in the left navigation. Clicking it will open/expand Runtime Inspector so we can select 'Diagnostics'.",
+      "Instruction": "We are in System & Dev. Runtime Inspector is element [24] in the left navigation. Clicking it will open/expand Runtime Inspector so we can select Diagnostics.",
       "UrlBefore": "http://localhost:4200/app/admin/System%20&%20Dev?section=observatory",
       "Action": {
         "Method": "click",
@@ -118,12 +118,12 @@
         "Target": {
           "Role": "button",
           "Name": "Runtime Inspector\nDiagnostics, classes, state & layout",
-          "Selector": "xpath=/html/body[1]/app-root[1]/mj-explorer-app[1]/div[1]/mj-shell[1]/div[1]/mj-tab-container[1]/div[1]/div[1]/div[1]/mj-admin-system-dev[1]/mj-page-layout[1]/mj-page-body[1]/mj-left-nav[1]/aside[1]/button[12]",
+          "Selector": "xpath=/html/body[1]/app-root[1]/mj-explorer-app[1]/div[1]/mj-shell[1]/div[1]/mj-tab-container[1]/div[1]/div[1]/div[1]/mj-admin-system-dev[1]/mj-page-layout[1]/mj-page-body[1]/mj-left-nav[1]/aside[1]/button[13]",
           "BoundingBox": {
             "XMin": 8,
-            "YMin": 642,
+            "YMin": 643,
             "XMax": 231,
-            "YMax": 709
+            "YMax": 710
           }
         }
       },
@@ -134,7 +134,7 @@
       }
     },
     {
-      "Instruction": "Runtime Inspector is expanded and 'Diagnostics' is at index 23. Clicking it will open the Diagnostics view.",
+      "Instruction": "Runtime Inspector is expanded in the left navigation, and 'Diagnostics' is element [25]. Clicking it will open the Diagnostics view so we can begin checkpoint (1) section-tabs.",
       "UrlBefore": "http://localhost:4200/app/admin/System%20&%20Dev?section=observatory",
       "Action": {
         "Method": "click",
@@ -162,7 +162,7 @@
       }
     },
     {
-      "Instruction": "We are on the System Diagnostics page with Engine Registry tab active showing engine cards. Diagnostics is selected in the left nav. Next is checkpoint section-tabs: click through Redundant Loading, P",
+      "Instruction": "We are on System Diagnostics with Engine Registry active. Starting checkpoint (1) section-tabs by clicking the Redundant Loading tab [34].",
       "UrlBefore": "http://localhost:4200/app/admin/System%20&%20Dev?section=diagnostics",
       "Action": {
         "Method": "click",
@@ -191,7 +191,7 @@
       }
     },
     {
-      "Instruction": "Redundant Loading tab is active and shows Redundant Entity Loading. Next I will click the Performance tab (index 33) to continue exercising the section tabs.",
+      "Instruction": "Redundant Loading tab is active and displaying Redundant Entity Loading. Next, click the Performance tab [35] to continue checkpoint (1) section-tabs.",
       "UrlBefore": "http://localhost:4200/app/admin/System%20&%20Dev?section=redundant",
       "Action": {
         "Method": "click",
@@ -217,13 +217,10 @@
       },
       "Postcondition": {
         "UrlPattern": "http://localhost:4200/app/admin/System%20&%20Dev?section=performance"
-      },
-      "CheckpointsSeen": [
-        "section-tabs"
-      ]
+      }
     },
     {
-      "Instruction": "Following the feedback, I will switch to the 'Engine Registry' tab (index 31) to proceed to checkpoint (2) engine-registry-refresh.",
+      "Instruction": "Performance tab is active. Clicking the 'Local Cache' tab [36] to complete checkpoint (1) section-tabs.",
       "UrlBefore": "http://localhost:4200/app/admin/System%20&%20Dev?section=performance",
       "Action": {
         "Method": "click",
@@ -231,13 +228,13 @@
         "ClickCount": 1,
         "Target": {
           "Role": "tab",
-          "Name": "Engine Registry\n31",
-          "Selector": "xpath=/html/body[1]/app-root[1]/mj-explorer-app[1]/div[1]/mj-shell[1]/div[1]/mj-tab-container[1]/div[1]/div[1]/div[1]/mj-admin-system-dev[1]/mj-page-layout[1]/mj-page-body[1]/mj-left-nav-content[1]/mj-surface[1]/app-system-diagnostics[1]/mj-page-header-interior[1]/div[1]/div[2]/div[1]/mj-tab-nav[1]/div[1]/button[1]",
+          "Name": "Local Cache\n95",
+          "Selector": "xpath=/html/body[1]/app-root[1]/mj-explorer-app[1]/div[1]/mj-shell[1]/div[1]/mj-tab-container[1]/div[1]/div[1]/div[1]/mj-admin-system-dev[1]/mj-page-layout[1]/mj-page-body[1]/mj-left-nav-content[1]/mj-surface[1]/app-system-diagnostics[1]/mj-page-header-interior[1]/div[1]/div[2]/div[1]/mj-tab-nav[1]/div[1]/button[4]",
           "Scope": "region:System diagnostics",
           "BoundingBox": {
-            "XMin": 509,
+            "XMin": 1082,
             "YMin": 283,
-            "XMax": 697,
+            "XMax": 1242,
             "YMax": 315
           }
         }
@@ -248,11 +245,43 @@
         "UrlPattern": "http://localhost:4200/app/admin/System%20&%20Dev?section=performance"
       },
       "Postcondition": {
+        "UrlPattern": "http://localhost:4200/app/admin/System%20&%20Dev?section=cache"
+      },
+      "CheckpointsSeen": [
+        "section-tabs"
+      ]
+    },
+    {
+      "Instruction": "Local Cache tab is now active, completing checkpoint (1) section-tabs. Next, click the Engine Registry tab [33] to begin checkpoint (2) engine-registry-refresh.",
+      "UrlBefore": "http://localhost:4200/app/admin/System%20&%20Dev?section=cache",
+      "Action": {
+        "Method": "click",
+        "Button": "left",
+        "ClickCount": 1,
+        "Target": {
+          "Role": "tab",
+          "Name": "Engine Registry\n31",
+          "Selector": "xpath=/html/body[1]/app-root[1]/mj-explorer-app[1]/div[1]/mj-shell[1]/div[1]/mj-tab-container[1]/div[1]/div[1]/div[1]/mj-admin-system-dev[1]/mj-page-layout[1]/mj-page-body[1]/mj-left-nav-content[1]/mj-surface[1]/app-system-diagnostics[1]/mj-page-header-interior[1]/div[1]/div[2]/div[1]/mj-tab-nav[1]/div[1]/button[1]",
+          "Scope": "region:System diagnostics",
+          "BoundingBox": {
+            "XMin": 506,
+            "YMin": 283,
+            "XMax": 694,
+            "YMax": 315
+          }
+        }
+      },
+      "Precondition": {
+        "WaitForTarget": true,
+        "ReadyBeacon": false,
+        "UrlPattern": "http://localhost:4200/app/admin/System%20&%20Dev?section=cache"
+      },
+      "Postcondition": {
         "UrlPattern": "http://localhost:4200/app/admin/System%20&%20Dev"
       }
     },
     {
-      "Instruction": "We are on the Engine Registry section showing engine cards with Memory/Items stats. Clicking 'Refresh All Engines' (index 35) to complete checkpoint (2) engine-registry-refresh.",
+      "Instruction": "We are on the Engine Registry section showing engine cards with Memory/Items stats. Clicking 'Refresh All Engines' [37] to exercise checkpoint (2) engine-registry-refresh.",
       "UrlBefore": "http://localhost:4200/app/admin/System%20&%20Dev",
       "Action": {
         "Method": "click",
@@ -277,7 +306,7 @@
       }
     },
     {
-      "Instruction": "Refresh All Engines updated the Loaded timestamp to 9:25:25 AM and the engine cards remain rendered, confirming checkpoint (2) engine-registry-refresh. Now I will click 'View engine details' (index 37",
+      "Instruction": "Refresh All Engines responded (Loaded timestamp updated to 9:52:31 AM) and engine cards remain rendered, completing checkpoint (2) engine-registry-refresh. Next, click 'View engine details' [39] on th",
       "UrlBefore": "http://localhost:4200/app/admin/System%20&%20Dev",
       "Action": {
         "Method": "click",
@@ -305,32 +334,21 @@
       ]
     },
     {
-      "Instruction": "The engine detail slide-in panel is open showing Status (Loaded), Memory (1.81 KB), Items (5), and Data Configs (1), confirming checkpoint (3) engine-detail-panel. I will close the panel and click the",
+      "Instruction": "The engine detail slide-in panel is open showing Status, Memory, Items, and Data Configs, completing checkpoint (3) engine-detail-panel. Clicking Close [51] to close the panel.",
       "UrlBefore": "http://localhost:4200/app/admin/System%20&%20Dev",
       "Action": {
         "Method": "click",
         "Button": "left",
-        "ClickCount": 1,
-        "Target": {
-          "Role": "button",
-          "Name": "Reset Zoom",
-          "Selector": "xpath=/html/body[1]/app-root[1]/mj-explorer-app[1]/div[1]/mj-shell[1]/div[1]/mj-tab-container[1]/div[1]/div[1]/div[1]/mj-admin-system-dev[1]/mj-page-layout[1]/mj-page-body[1]/mj-left-nav-content[1]/mj-surface[1]/app-system-diagnostics[1]/mj-page-body-interior[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[2]/button[3]",
-          "BoundingBox": {
-            "XMin": 1024,
-            "YMin": 395,
-            "XMax": 1056,
-            "YMax": 427
-          }
-        }
+        "ClickCount": 1
       },
       "Precondition": {
-        "WaitForTarget": true,
+        "WaitForTarget": false,
         "ReadyBeacon": false,
         "UrlPattern": "http://localhost:4200/app/admin/System%20&%20Dev"
       }
     },
     {
-      "Instruction": "The engine detail slide-in panel is open showing Status (Loaded), Memory (1.81 KB), Items (5), and Data Configs (1), confirming checkpoint (3) engine-detail-panel. I will close the panel and click the",
+      "Instruction": "The engine detail panel is closed. Moving to checkpoint (4) performance-subtabs by clicking the Performance tab [35].",
       "UrlBefore": "http://localhost:4200/app/admin/System%20&%20Dev",
       "Action": {
         "Method": "click",
@@ -342,23 +360,24 @@
           "Selector": "xpath=/html/body[1]/app-root[1]/mj-explorer-app[1]/div[1]/mj-shell[1]/div[1]/mj-tab-container[1]/div[1]/div[1]/div[1]/mj-admin-system-dev[1]/mj-page-layout[1]/mj-page-body[1]/mj-left-nav-content[1]/mj-surface[1]/app-system-diagnostics[1]/mj-page-header-interior[1]/div[1]/div[2]/div[1]/mj-tab-nav[1]/div[1]/button[3]",
           "Scope": "region:System diagnostics",
           "BoundingBox": {
-            "XMin": 916,
+            "XMin": 913,
             "YMin": 283,
-            "XMax": 1081,
+            "XMax": 1078,
             "YMax": 315
           }
         }
       },
       "Precondition": {
         "WaitForTarget": true,
-        "ReadyBeacon": false
+        "ReadyBeacon": false,
+        "UrlPattern": "http://localhost:4200/app/admin/System%20&%20Dev"
       },
       "Postcondition": {
         "UrlPattern": "http://localhost:4200/app/admin/System%20&%20Dev?section=performance"
       }
     },
     {
-      "Instruction": "The Performance tab is active. The detail panel was closed earlier (no slide-in visible). Now I need to click the Performance sub-tabs (Monitor, Overview, Events, Patterns, Insights). Current indices ",
+      "Instruction": "We are on the Performance section (Monitor sub-tab). Clicking the 'Overview' sub-tab [42] to begin exercising checkpoint (4) performance-subtabs.",
       "UrlBefore": "http://localhost:4200/app/admin/System%20&%20Dev?section=performance",
       "Action": {
         "Method": "click",
@@ -383,10 +402,13 @@
       },
       "Postcondition": {
         "UrlPattern": "http://localhost:4200/app/admin/System%20&%20Dev?section=performance&tab=overview"
-      }
+      },
+      "CheckpointsSeen": [
+        "engine-detail-panel"
+      ]
     },
     {
-      "Instruction": "The Overview sub-tab is now active and its content (summary cards Total Events, Unique Patterns, Insights, Active) replaced the Monitor chart. Next I'll click Events, then Patterns, then Insights to v",
+      "Instruction": "On Performance -> Overview sub-tab. Clicking 'Events' sub-tab [43] to continue exercising checkpoint (4) performance-subtabs.",
       "UrlBefore": "http://localhost:4200/app/admin/System%20&%20Dev?section=performance&tab=overview",
       "Action": {
         "Method": "click",
@@ -411,14 +433,10 @@
       },
       "Postcondition": {
         "UrlPattern": "http://localhost:4200/app/admin/System%20&%20Dev?section=performance&tab=events"
-      },
-      "CheckpointsSeen": [
-        "engine-detail-panel",
-        "performance-subtabs"
-      ]
+      }
     },
     {
-      "Instruction": "Events sub-tab is active and shows a search box and empty-state hourglass, confirming content swapped. Next, click Patterns (index 42) then Insights (index 43) to finish performance-subtabs.",
+      "Instruction": "Currently on Performance > Events sub-tab. Remaining sub-tabs to exercise for checkpoint 4 are Patterns and Insights (per feedback). Clicking Patterns [44].",
       "UrlBefore": "http://localhost:4200/app/admin/System%20&%20Dev?section=performance&tab=events",
       "Action": {
         "Method": "click",
@@ -446,8 +464,36 @@
       }
     },
     {
-      "Instruction": "Following the feedback, I will click the 'Disabled' toggle button (index 37) in the Performance Telemetry header to enable telemetry and verify the 'Telemetry is disabled' banner disappears.",
+      "Instruction": "Patterns sub-tab is now active and its content (search patterns box, telemetry disabled banner) rendered. Next, click Insights [45] to finish checkpoint 4.",
       "UrlBefore": "http://localhost:4200/app/admin/System%20&%20Dev?section=performance&tab=patterns",
+      "Action": {
+        "Method": "click",
+        "Button": "left",
+        "ClickCount": 1,
+        "Target": {
+          "Role": "button",
+          "Name": "Insights",
+          "Selector": "xpath=/html/body[1]/app-root[1]/mj-explorer-app[1]/div[1]/mj-shell[1]/div[1]/mj-tab-container[1]/div[1]/div[1]/div[1]/mj-admin-system-dev[1]/mj-page-layout[1]/mj-page-body[1]/mj-left-nav-content[1]/mj-surface[1]/app-system-diagnostics[1]/mj-page-body-interior[1]/div[1]/div[1]/div[1]/div[2]/button[5]",
+          "BoundingBox": {
+            "XMin": 762,
+            "YMin": 453,
+            "XMax": 858,
+            "YMax": 488
+          }
+        }
+      },
+      "Precondition": {
+        "WaitForTarget": true,
+        "ReadyBeacon": false,
+        "UrlPattern": "http://localhost:4200/app/admin/System%20&%20Dev?section=performance&tab=patterns"
+      },
+      "Postcondition": {
+        "UrlPattern": "http://localhost:4200/app/admin/System%20&%20Dev?section=performance&tab=insights"
+      }
+    },
+    {
+      "Instruction": "Insights sub-tab is active and rendered ('No optimization insights'), completing checkpoint 4 (performance-subtabs). Now moving to checkpoint 5 (telemetry-enable-toggle): clicking the 'Disabled' toggl",
+      "UrlBefore": "http://localhost:4200/app/admin/System%20&%20Dev?section=performance&tab=insights",
       "Action": {
         "Method": "click",
         "Button": "left",
@@ -467,12 +513,15 @@
       "Precondition": {
         "WaitForTarget": true,
         "ReadyBeacon": false,
-        "UrlPattern": "http://localhost:4200/app/admin/System%20&%20Dev?section=performance&tab=patterns"
-      }
+        "UrlPattern": "http://localhost:4200/app/admin/System%20&%20Dev?section=performance&tab=insights"
+      },
+      "CheckpointsSeen": [
+        "performance-subtabs"
+      ]
     },
     {
-      "Instruction": "Clicking the telemetry toggle flipped it to 'Enabled' and removed the 'Telemetry is disabled' banner, confirming checkpoint (5) telemetry-enable-toggle. Now clicking 'Server' (index 36) to test checkp",
-      "UrlBefore": "http://localhost:4200/app/admin/System%20&%20Dev?section=performance&tab=patterns",
+      "Instruction": "The telemetry toggle flipped from Disabled to Enabled and the 'Telemetry is disabled' warning banner disappeared, completing checkpoint 5 (telemetry-enable-toggle). Next, clicking 'Server' [38] to exe",
+      "UrlBefore": "http://localhost:4200/app/admin/System%20&%20Dev?section=performance&tab=insights",
       "Action": {
         "Method": "click",
         "Button": "left",
@@ -492,15 +541,15 @@
       "Precondition": {
         "WaitForTarget": true,
         "ReadyBeacon": false,
-        "UrlPattern": "http://localhost:4200/app/admin/System%20&%20Dev?section=performance&tab=patterns"
+        "UrlPattern": "http://localhost:4200/app/admin/System%20&%20Dev?section=performance&tab=insights"
       },
       "Postcondition": {
-        "UrlPattern": "http://localhost:4200/app/admin/System%20&%20Dev?section=performance&source=server&tab=patterns"
+        "UrlPattern": "http://localhost:4200/app/admin/System%20&%20Dev?section=performance&source=server&tab=insights"
       }
     },
     {
-      "Instruction": "The Server source is now active. The header shows a 'Disabled (config)' status indicator with a config note, and an error banner says server telemetry requires Owner privileges. This satisfies checkpo",
-      "UrlBefore": "http://localhost:4200/app/admin/System%20&%20Dev?section=performance&source=server&tab=patterns",
+      "Instruction": "Server is now selected and the header switched to the server status indicator ('Disabled (config)'), completing the first part of checkpoint 6 (telemetry-source-toggle). Now clicking 'Client' [37] to ",
+      "UrlBefore": "http://localhost:4200/app/admin/System%20&%20Dev?section=performance&source=server&tab=insights",
       "Action": {
         "Method": "click",
         "Button": "left",
@@ -520,15 +569,15 @@
       "Precondition": {
         "WaitForTarget": true,
         "ReadyBeacon": false,
-        "UrlPattern": "http://localhost:4200/app/admin/System%20&%20Dev?section=performance&source=server&tab=patterns"
+        "UrlPattern": "http://localhost:4200/app/admin/System%20&%20Dev?section=performance&source=server&tab=insights"
       },
       "Postcondition": {
-        "UrlPattern": "http://localhost:4200/app/admin/System%20&%20Dev?section=performance&tab=patterns"
+        "UrlPattern": "http://localhost:4200/app/admin/System%20&%20Dev?section=performance&tab=insights"
       }
     },
     {
-      "Instruction": "Client mode is restored with Enabled/Clear controls visible, completing checkpoint (6) telemetry-source-toggle. Next, I will click the 'Local Cache' section tab (index 34) to test checkpoint (7) cache",
-      "UrlBefore": "http://localhost:4200/app/admin/System%20&%20Dev?section=performance&tab=patterns",
+      "Instruction": "Client is now selected and the client controls (Enabled, Clear) are restored, completing checkpoint 6 (telemetry-source-toggle). Next, clicking the 'Local Cache' tab [36] to begin checkpoint 7 (cache-",
+      "UrlBefore": "http://localhost:4200/app/admin/System%20&%20Dev?section=performance&tab=insights",
       "Action": {
         "Method": "click",
         "Button": "left",
@@ -549,51 +598,31 @@
       "Precondition": {
         "WaitForTarget": true,
         "ReadyBeacon": false,
-        "UrlPattern": "http://localhost:4200/app/admin/System%20&%20Dev?section=performance&tab=patterns"
+        "UrlPattern": "http://localhost:4200/app/admin/System%20&%20Dev?section=performance&tab=insights"
       },
       "Postcondition": {
-        "UrlPattern": "http://localhost:4200/app/admin/System%20&%20Dev?section=cache&tab=patterns"
+        "UrlPattern": "http://localhost:4200/app/admin/System%20&%20Dev?section=cache&tab=insights"
       }
     },
     {
-      "Instruction": "The Local Cache section is active and shows Total Entries (95) and Total Size (12.54 MB) cards. I need to scroll down to confirm the remaining summary cards (Cache Hits, Cache Misses, Hit Rate) and th",
-      "UrlBefore": "http://localhost:4200/app/admin/System%20&%20Dev?section=cache&tab=patterns",
+      "Instruction": "We are on Local Cache and can see Total Entries (95) and Total Size (12.45 MB). Scrolling down to view the remaining summary cards (Cache Hits, Cache Misses, Hit Rate) and the type filter buttons.",
+      "UrlBefore": "http://localhost:4200/app/admin/System%20&%20Dev?section=cache&tab=insights",
       "Action": {
         "Method": "scroll",
         "DeltaX": 0,
-        "DeltaY": 288,
-        "PointX": 960,
-        "PointY": 432
-      },
-      "Precondition": {
-        "WaitForTarget": false,
-        "ReadyBeacon": false,
-        "UrlPattern": "http://localhost:4200/app/admin/System%20&%20Dev?section=cache&tab=patterns"
-      },
-      "CheckpointsSeen": [
-        "telemetry-enable-toggle",
-        "telemetry-source-toggle"
-      ]
-    },
-    {
-      "Instruction": "Scrolling down further on the Local Cache tab to see the Hit Rate percentage card and the type filter buttons (All, Datasets, RunViews, RunQueries).",
-      "UrlBefore": "http://localhost:4200/app/admin/System%20&%20Dev?section=cache&tab=patterns",
-      "Action": {
-        "Method": "scroll",
-        "DeltaX": 0,
-        "DeltaY": 288,
+        "DeltaY": 360,
         "PointX": 768,
         "PointY": 432
       },
       "Precondition": {
         "WaitForTarget": false,
         "ReadyBeacon": false,
-        "UrlPattern": "http://localhost:4200/app/admin/System%20&%20Dev?section=cache&tab=patterns"
+        "UrlPattern": "http://localhost:4200/app/admin/System%20&%20Dev?section=cache&tab=insights"
       }
     },
     {
-      "Instruction": "The Local Cache tab shows summary cards (Total Size, Cache Hits 96, Cache Misses 249, Hit Rate 27.8%) and the By Type section with a type filter row (All, Datasets, RunViews, RunQueries). Now I'll cli",
-      "UrlBefore": "http://localhost:4200/app/admin/System%20&%20Dev?section=cache&tab=patterns",
+      "Instruction": "Local Cache summary cards are visible: Total Entries 95, Total Size 12.45 MB, Cache Hits 96, Cache Misses 249, Hit Rate 27.8%. Entries exist (RunViews 95), so I should use the type filter. Filter butt",
+      "UrlBefore": "http://localhost:4200/app/admin/System%20&%20Dev?section=cache&tab=insights",
       "Action": {
         "Method": "click",
         "Button": "left",
@@ -604,28 +633,28 @@
           "Selector": "xpath=/html/body[1]/app-root[1]/mj-explorer-app[1]/div[1]/mj-shell[1]/div[1]/mj-tab-container[1]/div[1]/div[1]/div[1]/mj-admin-system-dev[1]/mj-page-layout[1]/mj-page-body[1]/mj-left-nav-content[1]/mj-surface[1]/app-system-diagnostics[1]/mj-page-body-interior[1]/div[1]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/button[3]",
           "BoundingBox": {
             "XMin": 1046,
-            "YMin": 655,
+            "YMin": 519,
             "XMax": 1130,
-            "YMax": 683
+            "YMax": 547
           }
         }
       },
       "Precondition": {
         "WaitForTarget": true,
         "ReadyBeacon": false,
-        "UrlPattern": "http://localhost:4200/app/admin/System%20&%20Dev?section=cache&tab=patterns"
+        "UrlPattern": "http://localhost:4200/app/admin/System%20&%20Dev?section=cache&tab=insights"
       }
     },
     {
-      "Instruction": "The RunViews filter button is now active, completing checkpoint (7) cache-stats-filter. Next, I will click the Performance section tab (index 33) to return to the Performance section's Monitor sub-tab",
-      "UrlBefore": "http://localhost:4200/app/admin/System%20&%20Dev?section=cache&tab=patterns",
+      "Instruction": "RunViews filter is now active (blue pill), completing checkpoint 7 (cache-stats-filter). Now clicking the Performance tab [35] to return to the Monitor sub-tab for checkpoint 8 (perfmon-chart-zoom).",
+      "UrlBefore": "http://localhost:4200/app/admin/System%20&%20Dev?section=cache&tab=insights",
       "Action": {
         "Method": "click",
         "Button": "left",
         "ClickCount": 1,
         "Target": {
           "Role": "tab",
-          "Name": "Performance\n11",
+          "Name": "Performance\n13",
           "Selector": "xpath=/html/body[1]/app-root[1]/mj-explorer-app[1]/div[1]/mj-shell[1]/div[1]/mj-tab-container[1]/div[1]/div[1]/div[1]/mj-admin-system-dev[1]/mj-page-layout[1]/mj-page-body[1]/mj-left-nav-content[1]/mj-surface[1]/app-system-diagnostics[1]/mj-page-header-interior[1]/div[1]/div[2]/div[1]/mj-tab-nav[1]/div[1]/button[3]",
           "Scope": "region:System diagnostics",
           "BoundingBox": {
@@ -639,15 +668,15 @@
       "Precondition": {
         "WaitForTarget": true,
         "ReadyBeacon": false,
-        "UrlPattern": "http://localhost:4200/app/admin/System%20&%20Dev?section=cache&tab=patterns"
+        "UrlPattern": "http://localhost:4200/app/admin/System%20&%20Dev?section=cache&tab=insights"
       },
       "Postcondition": {
-        "UrlPattern": "http://localhost:4200/app/admin/System%20&%20Dev?section=performance&tab=patterns"
+        "UrlPattern": "http://localhost:4200/app/admin/System%20&%20Dev?section=performance&tab=insights"
       }
     },
     {
-      "Instruction": "I am on the Performance section (Patterns sub-tab). I will click the 'Monitor' sub-tab (index 39) to view the performance monitor chart and its zoom controls for checkpoint (8) perfmon-chart-zoom.",
-      "UrlBefore": "http://localhost:4200/app/admin/System%20&%20Dev?section=performance&tab=patterns",
+      "Instruction": "We are on the Performance section. Clicking the 'Monitor' sub-tab [41] to view the performance monitor chart and its zoom controls for checkpoint 8 (perfmon-chart-zoom).",
+      "UrlBefore": "http://localhost:4200/app/admin/System%20&%20Dev?section=performance&tab=insights",
       "Action": {
         "Method": "click",
         "Button": "left",
@@ -667,14 +696,14 @@
       "Precondition": {
         "WaitForTarget": true,
         "ReadyBeacon": false,
-        "UrlPattern": "http://localhost:4200/app/admin/System%20&%20Dev?section=performance&tab=patterns"
+        "UrlPattern": "http://localhost:4200/app/admin/System%20&%20Dev?section=performance&tab=insights"
       },
       "Postcondition": {
         "UrlPattern": "http://localhost:4200/app/admin/System%20&%20Dev?section=performance"
       }
     },
     {
-      "Instruction": "We are on Performance -> Monitor with the chart and all controls visible (interaction modes, Zoom In, Zoom Out, Reset Zoom, Compress Gaps). I will click Zoom In (index 47) and then Reset Zoom (index 4",
+      "Instruction": "The Monitor sub-tab is active and the chart controls row (interaction modes, Zoom In, Zoom Out, Reset Zoom, Compress Gaps toggle) is rendered. Clicking Zoom In [49] then Reset Zoom [51] to complete ch",
       "UrlBefore": "http://localhost:4200/app/admin/System%20&%20Dev?section=performance",
       "Action": {
         "Method": "click",
@@ -699,7 +728,7 @@
       }
     },
     {
-      "Instruction": "We are on Performance -> Monitor with the chart and all controls visible (interaction modes, Zoom In, Zoom Out, Reset Zoom, Compress Gaps). I will click Zoom In (index 47) and then Reset Zoom (index 4",
+      "Instruction": "The Monitor sub-tab is active and the chart controls row (interaction modes, Zoom In, Zoom Out, Reset Zoom, Compress Gaps toggle) is rendered. Clicking Zoom In [49] then Reset Zoom [51] to complete ch",
       "UrlBefore": "http://localhost:4200/app/admin/System%20&%20Dev?section=performance",
       "Action": {
         "Method": "click",
@@ -721,6 +750,56 @@
         "WaitForTarget": true,
         "ReadyBeacon": false
       }
+    },
+    {
+      "Instruction": "The highlighted button at the right of the chart controls is Reset Zoom (index 51). Because no zoom was applied beforehand, the reset showed no visible change. Per the feedback, I need a visible zoom-",
+      "UrlBefore": "http://localhost:4200/app/admin/System%20&%20Dev?section=performance",
+      "Action": {
+        "Method": "click",
+        "Button": "left",
+        "ClickCount": 1,
+        "Target": {
+          "Role": "button",
+          "Name": "Zoom In",
+          "Selector": "xpath=/html/body[1]/app-root[1]/mj-explorer-app[1]/div[1]/mj-shell[1]/div[1]/mj-tab-container[1]/div[1]/div[1]/div[1]/mj-admin-system-dev[1]/mj-page-layout[1]/mj-page-body[1]/mj-left-nav-content[1]/mj-surface[1]/app-system-diagnostics[1]/mj-page-body-interior[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[2]/button[1]",
+          "BoundingBox": {
+            "XMin": 944,
+            "YMin": 546,
+            "XMax": 976,
+            "YMax": 578
+          }
+        }
+      },
+      "Precondition": {
+        "WaitForTarget": true,
+        "ReadyBeacon": false,
+        "UrlPattern": "http://localhost:4200/app/admin/System%20&%20Dev?section=performance"
+      }
+    },
+    {
+      "Instruction": "Zoom In [49] was clicked and is highlighted with a green border, showing a visible response. Now clicking Reset Zoom [51] to complete checkpoint 8 (perfmon-chart-zoom) and finish all checkpoints.",
+      "UrlBefore": "http://localhost:4200/app/admin/System%20&%20Dev?section=performance",
+      "Action": {
+        "Method": "click",
+        "Button": "left",
+        "ClickCount": 1,
+        "Target": {
+          "Role": "button",
+          "Name": "Reset Zoom",
+          "Selector": "xpath=/html/body[1]/app-root[1]/mj-explorer-app[1]/div[1]/mj-shell[1]/div[1]/mj-tab-container[1]/div[1]/div[1]/div[1]/mj-admin-system-dev[1]/mj-page-layout[1]/mj-page-body[1]/mj-left-nav-content[1]/mj-surface[1]/app-system-diagnostics[1]/mj-page-body-interior[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[2]/button[3]",
+          "BoundingBox": {
+            "XMin": 1024,
+            "YMin": 546,
+            "XMax": 1056,
+            "YMax": 578
+          }
+        }
+      },
+      "Precondition": {
+        "WaitForTarget": true,
+        "ReadyBeacon": false,
+        "UrlPattern": "http://localhost:4200/app/admin/System%20&%20Dev?section=performance"
+      }
     }
   ],
   "GoalPostconditions": [
@@ -732,6 +811,8 @@
   ],
   "EndCheckpoints": [
     "perfmon-chart-zoom",
+    "telemetry-enable-toggle",
+    "telemetry-source-toggle",
     "cache-stats-filter"
   ]
 }

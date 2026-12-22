@@ -3,7 +3,7 @@
   "AppBuildHash": "",
   "AppVersion": "",
   "GoalHash": "1dd4cff1",
-  "RecordedAt": "2026-12-21T09:53:52.813Z",
+  "RecordedAt": "2026-12-22T10:15:55.334Z",
   "Viewport": {
     "Width": 1280,
     "Height": 720
@@ -14,7 +14,7 @@
   ],
   "Steps": [
     {
-      "Instruction": "The round floating chat button is visible in the bottom-right corner of the Home page. I will hover over it (element [35]) to reveal its X (Hide chat overlay) button.",
+      "Instruction": "The round floating chat button is visible at the bottom right of Home. I need to hover over it to reveal its X (Hide chat overlay) button. Index 36 is the div at the end of the interactive elements li",
       "UrlBefore": "http://localhost:4200/app/home/Home",
       "Action": {
         "Method": "hover",
@@ -37,7 +37,7 @@
       }
     },
     {
-      "Instruction": "Hovering over the floating chat button revealed the 'Hide chat overlay' (X) button, which is element [35]. I will click it as the only action of this step.",
+      "Instruction": "Hovering over the floating chat button revealed the 'Hide chat overlay' (X) button at index 36. I will click it as the only action of this step.",
       "UrlBefore": "http://localhost:4200/app/home/Home",
       "Action": {
         "Method": "click",
@@ -62,7 +62,7 @@
       }
     },
     {
-      "Instruction": "The round floating chat button is now replaced by the thin 'Open chat' tab at the right edge (element [35]). I will click 'Open chat' as the only action of this step.",
+      "Instruction": "The round floating chat button has been replaced by the thin 'Open chat' tab at the right edge, and index 36 is the 'Open chat' button. I will click it as the only action of this step.",
       "UrlBefore": "http://localhost:4200/app/home/Home",
       "Action": {
         "Method": "click",
@@ -87,7 +87,7 @@
       }
     },
     {
-      "Instruction": "The chat panel is now open and its Minimize button (element [37]) is visible. I will click Minimize as the only action of this step.",
+      "Instruction": "The chat panel is now open and the Minimize button is visible at index 38. I will click Minimize as the only action of this step.",
       "UrlBefore": "http://localhost:4200/app/home/Home",
       "Action": {
         "Method": "click",

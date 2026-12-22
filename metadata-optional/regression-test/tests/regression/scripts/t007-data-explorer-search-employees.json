@@ -3,7 +3,7 @@
   "AppBuildHash": "",
   "AppVersion": "",
   "GoalHash": "64f49ea4",
-  "RecordedAt": "2026-12-21T08:52:00.327Z",
+  "RecordedAt": "2026-12-22T09:33:48.592Z",
   "Viewport": {
     "Width": 1280,
     "Height": 720
@@ -14,7 +14,7 @@
   ],
   "Steps": [
     {
-      "Instruction": "I am on the Home page and see the 'Open Data Explorer' button [16]. I will click it to go to Data Explorer.",
+      "Instruction": "We are on the Home page. I will click 'Open Data Explorer' to go to Data Explorer.",
       "UrlBefore": "http://localhost:4200/app/home/Home",
       "Action": {
         "Method": "click",
@@ -43,7 +43,7 @@
       }
     },
     {
-      "Instruction": "I am in Data Explorer -> Data. I will type 'Employees' into the left sidebar filter box [13] to find the Employees entity.",
+      "Instruction": "Data Explorer is loaded. I will type 'Employees' into the left sidebar filter box ('Filter 818 entities or views...') to find the 'Employees' entity.",
       "UrlBefore": "http://localhost:4200/app/data-explorer/Data",
       "Action": {
         "Method": "type",
@@ -51,7 +51,7 @@
         "PressEnter": false,
         "Target": {
           "Role": "textbox",
-          "Name": "Filter 816 entities or views...",
+          "Name": "Filter 818 entities or views...",
           "Selector": "xpath=/html/body[1]/app-root[1]/mj-explorer-app[1]/div[1]/mj-shell[1]/div[1]/mj-tab-container[1]/div[1]/div[1]/div[1]/mj-data-explorer-resource[1]/div[1]/mj-data-explorer-dashboard[1]/div[1]/mj-split-pane[1]/div[1]/as-split[1]/as-split-area[1]/div[1]/mj-explorer-navigation-panel[1]/div[1]/div[1]/div[1]/div[1]/input[1]",
           "BoundingBox": {
             "XMin": 10,
@@ -68,7 +68,7 @@
       }
     },
     {
-      "Instruction": "The sidebar filter now shows 'Employees' [23] under 'Admin (Deprecated)'. I will click [23] to open the Employees entity grid.",
+      "Instruction": "The sidebar filter now shows 'Employees' under 'Admin (Deprecated)'. I will click it (element 24) to open the Employees entity grid.",
       "UrlBefore": "http://localhost:4200/app/data-explorer/Data",
       "Action": {
         "Method": "click",
@@ -96,7 +96,7 @@
       }
     },
     {
-      "Instruction": "The Employees grid has loaded with 120 records. I will now type 'Castillo' into the 'Quick filter rows...' box [26] to filter the grid and verify its response.",
+      "Instruction": "The Employees grid has finished loading and shows 120 records. I will now type 'Castillo' into the 'Quick filter rows...' box (element 27) to test the grid filter.",
       "UrlBefore": "http://localhost:4200/app/data-explorer/Data?entity=MJ: Employees",
       "Action": {
         "Method": "type",
